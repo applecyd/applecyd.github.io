@@ -1,0 +1,3360 @@
+Package: libactivator
+Version: 0.9.1
+Architecture: iphoneos-arm
+Depends: mobilesubstrate
+Filename: debs/158176.deb
+Size: 22402
+MD5sum: 225787289727f659de5f72231e82a4da
+SHA1: 9a53701a8acf709133bacd1cd374c985bd80d05d
+SHA256: 8dc9224b8ebf4d59dba8126f009197554d854f68543d4ce2d3aa2d1619467730
+Section: App
+Priority: optional
+Description: A common library for activating apps via gestures, buttons and shortcuts
+Author: Ryan Petrich <rpetrich@gmail.com>
+Name: LibActivator
+
+Package: name.alleon.a2dpenabler
+Version: 1.0beta
+Architecture: iphoneos-arm
+Maintainer: Alleon <andjerk@gmail.com>
+Filename: debs/158183.deb
+Size: 113424
+MD5sum: 276e8601a8953438933eb3978a164fa6
+SHA1: fd76df29390722e5dc7d42de1fa3aa2aa82197d1
+SHA256: dc1b228d950458ed4058027b98461ebd3dd23aae63d5b99daea1227149036851
+Section: Mod
+Homepage: http://alleon.name/packet/a2dpenabler/
+Description: Включение A2DP (Bluetooth) на iPhone 2G
+Author: dmp <dmytro.me@gmail.com>
+Depiction: http://www.newapps.ru/depiction/a2dpenabler.html
+Name: A2DP Enabler
+Sponsor: NewApps.ru <http://www.newapps.ru>
+
+Package: name.alleon.abccontact
+Version: 1.0
+Architecture: iphoneos-arm
+Maintainer: Alleon <andjerk@gmail.com>
+Pre-Depends: firmware (>=3.1)
+Filename: debs/158188.deb
+Size: 1440
+MD5sum: 71130cc5fc2092720c494698938001f1
+SHA1: 2c5413bc3b3d64f6c290032a12692e84dc6ec4d0
+SHA256: d353a8d7c701501bff230ddaa9e6ac5583092f56d71fe9bf9a99e9c3b3c3bde6
+Section: Mod
+Homepage: http://alleon.name/packet/abccontact/
+Description: Нединамическая полоска контактов. Работает корректно на iOS 3.x.
+Author: NoName
+Depiction: http://www.newapps.ru/depiction/abccontact.html
+Name: ABC Contact
+Sponsor: NewApps <http://www.newapps.ru>
+
+Package: name.alleon.abccontact40
+Version: 1.0
+Architecture: iphoneos-arm
+Maintainer: Alleon <andjerk@gmail.com>
+Pre-Depends: firmware (>=4.0)
+Filename: debs/158197.deb
+Size: 1448
+MD5sum: 44699cbb784fe363e6dd87acbb829358
+SHA1: 740ec9bc095952ec71c77d3c58834fe74c3e96d4
+SHA256: 2f0b1834c2c810de74ebd294c93da7208e2046699f8cea83df5950c63acdee99
+Section: Mod
+Homepage: http://www.newapps.ru/?p=1099
+Description: Нединамическая полоска контактов для iOS 4.x
+Author: NoName
+Depiction: http://www.newapps.ru/depiction/abccontact40.html
+Name: ABC Contact for iOS 4
+Sponsor: NewApps <http://www.newapps.ru>
+
+Package: name.alleon.activedock
+Version: 1.1-2
+Architecture: iphoneos-arm
+Maintainer: Alleon <andjerk@gmail.com>
+Installed-Size: 242
+Depends: firmware (>= 6.0), mobilesubstrate, preferenceloader
+Filename: debs/158202.deb
+Size: 199502
+MD5sum: bd6d483c74bcaba6e65a9ee1221e4dcd
+SHA1: 09579a54fe4cd4e4d980d23336b4e3f4d4afc934
+SHA256: 5f8967a7daf2c25f10ddfdfbcc74b3529c5689e42fd32cd83c01cb3dd9dd4332
+Section: App
+Description: Добавление функции подсветки запущенных приложений и поведение иконок в доке.
+Author: FilippoBiga & Surenix <activedock.cydia@gmail.com>
+Depiction: http://www.newapps.ru/depiction/activedock.html
+Icon: file:///Library/PreferenceBundles/activedocksettings.bundle/icon@2x.png
+Name: ActiveDock
+Sponsor: NewApps.ru <http://www.newapps.ru>
+
+Package: name.alleon.addsearchengines
+Version: 1.2
+Architecture: iphoneos-arm
+Maintainer: Alleon <andjerk@gmail.com>
+Pre-Depends: firmware (>=4.0)
+Depends: name.alleon.logorepo
+Filename: debs/158205.deb
+Size: 2682
+MD5sum: a8316afe80695c8ba3b1825d0e46e700
+SHA1: f382d29191e6545667863427e883eb212541f2f4
+SHA256: 55a47c9fed61e4c03b60804d3a3796d6f3927e862fe09862140e9ac4479b5f71
+Section: Mod
+Homepage: http://www.newapps.ru/?p=1094
+Description: Мод добавляет в iPhone поисковые машины Яндекс, @Mail.Ru и Рамблер
+Author: kolochkov
+Depiction: http://www.newapps.ru/depiction/addsearchengines.html
+Name: AddSearchEngines
+Sponsor: NewApps <http://www.newapps.ru>
+
+Package: name.alleon.animatelockscreen
+Version: 1.0.6-1
+Architecture: iphoneos-arm
+Maintainer: Alleon <andjerk@gmail.com>
+Installed-Size: 547
+Depends: firmware (>= 4.0), mobilesubstrate, preferenceloader, org.chronic-dev.animate
+Conflicts: com.mpow.charbg
+Filename: debs/158214.deb
+Size: 500136
+MD5sum: ac96be8af80b9d140d7f43eae61ef906
+SHA1: 296debdfe7333da290a8bd829fb8e1dc76d99094
+SHA256: 51a17ffef5ce1cfad027af21247571e56871a2e9879bd36fbd7c97381ebd2d60
+Section: Mod
+Priority: optional
+Description: AnimateLockscreen - новый твик для добавления анимации на экран блокировки вашего iPhone.
+Author: MPow <alexx91@gmail.com>
+Depiction: http://www.newapps.ru/depiction/animatelockscreen.html
+Icon: file:///Library/PreferenceBundles/AnimateLockscreen.bundle/animatelockscreen@2x.png
+Name: AnimateLockscreen
+Sponsor: NewApps.ru <http://www.newapps.ru>
+
+Package: name.alleon.anyvoice
+Version: 1.0
+Architecture: iphoneos-arm
+Maintainer: Alleon <andjerk@gmail.com>
+Depends: mobilesubstrate
+Filename: debs/158220.deb
+Size: 6480
+MD5sum: b118c23e832b306d3a449e4a0581a6c1
+SHA1: 77a7f06e95abe69e54040e3f613a2520a9a21099
+SHA256: 805b229b6fa04c60039b06c6f62176d9b1f14fcee1385c5fa07b01eff5583d0e
+Section: Mod
+Homepage: http://modmyi.com/info/anyvoice.php
+Description: AnyVoice – твик, позволяющий добавить голосовому помощнику Siri один из 40 языков.
+Author: rud0lf77 <rud0lf77@me.com>
+Depiction: http://www.newapps.ru/depiction/anyvoice.html
+Name: AnyVoice
+Sponsor: NewApps.ru <http://www.newapps.ru>
+
+Package: name.alleon.appsync3
+Version: 1.0
+Architecture: iphoneos-arm
+Maintainer: Alleon <andjerk@gmail.com>
+Installed-Size: 549
+Pre-Depends: firmware (>= 3.0)
+Filename: debs/158226.deb
+Size: 292204
+MD5sum: 7164ef1879c8f43689ff2338b2e65ab0
+SHA1: 32949946cd530d64fe1819b1fc1be1fe3f59cc48
+SHA256: c99ebb0c73a1d72d85f0afd6faeb26c38596c9e97f8f5dc8d11b1e02e2ec7a09
+Section: App
+Priority: standard
+Homepage: http://alleon.name/packet/appsync3/
+Description: Патч для тестирования приложений, установленных с помощью файла *.ipa (3.0)
+Author: Reilly <FAKE@notarealemail.com>
+Depiction: http://www.newapps.ru/depiction/appsync3.html
+Name: AppSync for iOS 3.0
+Sponsor: NewApps.ru <http://www.newapps.ru>
+
+Package: name.alleon.appsync31
+Version: 1.0
+Architecture: iphoneos-arm
+Maintainer: Alleon <andjerk@gmail.com>
+Pre-Depends: firmware (>= 3.1)
+Filename: debs/158231.deb
+Size: 296668
+MD5sum: 6a7f86a046e2cd89992fd4f7aaed7bd7
+SHA1: 667443d1f5f84724da22b9a2c1efa2986497e3ee
+SHA256: 96573d3022f2695528637a130d39e164078ada8de5ec90bbe96973200797731d
+Section: App
+Priority: standard
+Homepage: http://alleon.name/packet/appsync31/
+Description: Патч для тестирования приложений, установленных с помощью файла *.ipa (3.1)
+Author: Reilly <FAKE@notarealemail.com>
+Depiction: http://www.newapps.ru/depiction/appsync31.html
+Name: AppSync for iOS 3.1
+Sponsor: NewApps.ru <http://www.newapps.ru>
+
+Package: name.alleon.appsync32
+Version: 1.0.1
+Architecture: iphoneos-arm
+Maintainer: Alleon <andjerk@gmail.com>
+Pre-Depends: firmware (>= 3.2)
+Depends: name.alleon.logorepo
+Filename: debs/158241.deb
+Size: 274738
+MD5sum: 8eb0dbb364e5035d6cf537126cc24b81
+SHA1: d49af98f7e2c649477611c52ca27bdeaecdc2e8d
+SHA256: 9bbba1c625997ff60e49f58e5570ec6a7f7e8522d776749dcbb3dda555960241
+Section: App
+Priority: standard
+Homepage: http://alleon.name/packet/appsync32/
+Description: Патч для тестирования приложений, установленных с помощью файла *.ipa (3.2)
+Author: Dissident <apps@hackulo.us>
+Depiction: http://www.newapps.ru/depiction/appsync32.html
+Name: AppSync for iOS 3.2
+Sponsor: NewApps.ru <http://www.newapps.ru>
+
+Package: name.alleon.appsync40
+Version: 1.0
+Architecture: iphoneos-arm
+Maintainer: Alleon <andjerk@gmail.com>
+Pre-Depends: firmware (= 4.0)
+Depends: name.alleon.logorepo
+Filename: debs/158248.deb
+Size: 285658
+MD5sum: 6025bbef81173d8b1958958ce586a2d9
+SHA1: 5ce74a8c613556f4b7c0684762845d5889314456
+SHA256: beab9520f0f8796886d2c9c98850fcdb73c967c5910a1af769d01a9b5842e924
+Section: App
+Priority: standard
+Homepage: http://alleon.name/packet/appsync40/
+Description: Патч для тестирования приложений, установленных с помощью файла *.ipa (4.0)
+Author: Reilly <appsync@hackulo.us>
+Depiction: http://www.newapps.ru/depiction/appsync40.html
+Name: AppSync for iOS 4.0
+Sponsor: NewApps.ru <http://www.newapps.ru>
+
+Package: name.alleon.appsync40plus
+Version: 1.1-5
+Architecture: iphoneos-arm
+Maintainer: Alleon <andjerk@gmail.com>
+Pre-Depends: firmware (>= 4.0)
+Filename: debs/158255.deb
+Size: 9284
+MD5sum: 5e349fe230460fc151516145b65d01a4
+SHA1: c4107dfa2d1dc6acd0f3ffa1402bb629eee86f57
+SHA256: 48fc94bff0eaa45a77295656461e856c4a9d0e9d6915bfa7232da2478ba66257
+Section: Mod
+Priority: standard
+Description: Патч для тестирования приложений, установленных с помощью файла *.ipa (iOS >4.0)
+Author: Dissident <apps@hackulo.us>
+Depiction: http://www.newapps.ru/depiction/appsync40plus.html
+Name: AppSync for iOS 4.0+
+Sponsor: NewApps.ru <http://www.newapps.ru>
+
+Package: name.alleon.appsync41
+Version: 1.0.2
+Architecture: iphoneos-arm
+Maintainer: Alleon <andjerk@gmail.com>
+Pre-Depends: firmware (= 4.1)
+Depends: name.alleon.logorepo
+Filename: debs/158264.deb
+Size: 285664
+MD5sum: ece323bc134d8370c80b50b2fee034e8
+SHA1: dbf3be55bb353b6ab62495a9a4aba57b50be3f88
+SHA256: 44b98ca31c32c33c91832a7eae6c69ca013c376d282fa14ab190dd53724f1d59
+Section: App
+Priority: standard
+Homepage: http://alleon.name/packet/appsync41/
+Description: Патч для тестирования приложений, установленных с помощью файла *.ipa (iOS 4.1)
+Author: Reilly <appsync@hackulo.us>
+Depiction: http://www.newapps.ru/depiction/appsync41.html
+Name: AppSync for iOS 4.1
+Sponsor: NewApps.ru <http://www.newapps.ru>
+
+Package: name.alleon.appsync42
+Version: 1.0
+Architecture: iphoneos-arm
+Maintainer: Alleon <andjerk@gmail.com>
+Pre-Depends: firmware (>= 4.2)
+Depends: name.alleon.logorepo
+Filename: debs/158273.deb
+Size: 242450
+MD5sum: 387a1267ece9e460b7e789f21d9b12b6
+SHA1: be33ec37c203a2a520b0aaee50868da2132b2813
+SHA256: 8d138e886df5e277e08d83a61bc1989f0f1ced6905b3ee406898507d80e401f4
+Section: App
+Priority: standard
+Homepage: http://alleon.name/packet/appsync42/
+Description: Патч для тестирования приложений, установленных с помощью файла *.ipa (iOS 4.2)
+Author: Reilly <appsync@hackulo.us>
+Depiction: http://www.newapps.ru/depiction/appsync42.html
+Name: AppSync for iOS 4.2
+Sponsor: NewApps.ru <http://www.newapps.ru>
+
+Package: name.alleon.appsync50plus
+Version: 2.2
+Architecture: iphoneos-arm
+Maintainer: Alleon <andjerk@gmail.com>
+Pre-Depends: firmware (>= 5.0), mobilesubstrate
+Filename: debs/158283.deb
+Size: 4560
+MD5sum: 83c0bdc03ec6d9159adcfe589384b467
+SHA1: e01e69f8dbbe87206c6c7e27a7a1701a0f10224f
+SHA256: 0581c5f2f963783cbee7da43ad2d43efc0c9f3e6421cabab67f396cc70f50494
+Section: Mod
+Priority: standard
+Description: Патч для тестирования приложений, установленных с помощью файла *.ipa (iOS >5.0)
+Author: Dissident <apps@hackulo.us>
+Depiction: http://www.newapps.ru/depiction/appsync50plus.html
+Name: AppSync for iOS 5.0+
+Sponsor: NewApps.ru <http://www.newapps.ru>
+
+Package: name.alleon.appsync70plus
+Version: 4.4-1
+Architecture: iphoneos-arm
+Maintainer: Alleon <andjerk@gmail.com>
+Installed-Size: 88
+Pre-Depends: firmware (>= 5.0), mobilesubstrate (>= 0.9.5000)
+Depends: mobilesubstrate
+Conflicts: us.hackulo.appsync50, us.hackulo.appsync50plus, com.hackyouriphone.appsync7, com.teiron.ppsync, appsync50plus2.25pp
+Replaces: us.hackulo.appsync50
+Filename: debs/158290.deb
+Size: 4200
+MD5sum: 9a0e1ab9c71abe563357e4c0c0f53082
+SHA1: 1f08ad087999211297707ec2a3790155a5f0cf4b
+SHA256: 3f84a1c36b9bcc9f46c25219a2c66f5f5bc029d81eb2421b4e09cac233fcd509
+Section: Mod
+Description: Патч для тестирования приложений, установленных с помощью файла *.ipa (iOS >7.0)
+Author: Linus Yang, Karen Tsai <angelXwind@angelxwind.net>
+Depiction: http://www.newapps.ru/depiction/appsync70plus.html
+Name: AppSync for iOS 7.0+
+Sponsor: NewApps.ru <http://www.newapps.ru>
+
+Package: name.alleon.atimetool
+Version: 1.9.3
+Architecture: iphoneos-arm
+Maintainer: Alleon <andjerk@gmail.com>
+Depends: mobilesubstrate, firmware (>= 3.0)
+Filename: debs/158298.deb
+Size: 485804
+MD5sum: 9251d8b593514849fdc3b2d66c8e48d0
+SHA1: 58b749d6fb847a3d04fdc1b736024baa8520039f
+SHA256: 3f110e1925f8f871327dfee4331511735d7692e77b9676b0efd6c8fb6dc1e03c
+Section: App
+Priority: extra
+Description: aTimeTool - утилита, которая позволяет автоматически вкл/выкл Airplane mode, питание, Wi-Fi, Bluetooth и др. по расписанию.
+Author: niufenfen <niu-fenfen@hotmail.com>
+Depiction: http://www.newapps.ru/depiction/atimetool.html
+Name: aTimeTool
+Sponsor: NewApps <http://www.newapps.ru>
+
+Package: name.alleon.auxo
+Version: 1.1-4
+Architecture: iphoneos-arm
+Maintainer: Alleon <andjerk@gmail.com>
+Installed-Size: 2077
+Depends: firmware (>= 5.1), mobilesubstrate, preferenceloader
+Filename: debs/158305.deb
+Size: 1599982
+MD5sum: 3875d5e7bb64b380bdbf6d997f699b53
+SHA1: 5ac0fc6979fbfbd7e81d0b9daedd2986d635a25e
+SHA256: f3038cb3000791d1a29c30b2f1b3a7368f98d86c1e4c97c4903718713355a4c5
+Section: Mod
+Description: Auxo - новый дизайн стандартного свитчера.
+Author: A3tweaks <A3tweaks@gmail.com>
+Depiction: http://www.newapps.ru/depiction/auxo.html
+Icon: file:///Library/PreferenceLoader/Preferences/AuxoIcon@2x.png
+Name: Auxo
+Sponsor: NewApps.ru <http://www.newapps.ru>
+
+Package: name.alleon.barrel
+Version: 1.5.8-1
+Architecture: iphoneos-arm
+Maintainer: Alleon <andjerk@gmail.com>
+Installed-Size: 66
+Depends: firmware(>= 3.0), mobilesubstrate, preferenceloader
+Conflicts: name.alleon.sbrotator
+Filename: debs/158313.deb
+Size: 28302
+MD5sum: 4ee72b90ab8f64226383e6cf43035e74
+SHA1: db91261509b11779557d13397eeb4c28ec2b3e01
+SHA256: a0ade2604187b24a67997d01221d103233aedb008a6dfb5932afa13ab5a360a0
+Section: App
+Homepage: http://alleon.name/packet/barrel
+Description: Barrel превращает «плоское» перелистывание экранов рабочего стола в трехмерное вращение кубов.
+Author: Aaron Ash (Charybdis) <support@multifl0w.com>
+Depiction: http://www.newapps.ru/depiction/barrel.html
+Icon: file:///Library/PreferenceBundles/threedeeprefs.bundle/threedeeprefs@2x.png
+Name: Barrel
+Sponsor: NewApps.ru <http://www.newapps.ru>
+
+Package: name.alleon.batterycontrol
+Version: 1.1.0
+Architecture: iphoneos-arm
+Maintainer: Alleon <andjerk@gmail.com>
+Pre-Depends: mobilesubstrate, preferenceloader
+Depends: firmware (>= 3.0)
+Filename: debs/158318.deb
+Size: 46860
+MD5sum: 04449fecdc6a691afb20c104fbc5a100
+SHA1: 7f690cf417a072ac965ff5a1536b6c9dc9c79db4
+SHA256: 903292d0b56801f747a5363e02aeecb2d4bd0d7a79b5a78bb8ba5d0f28e4823a
+Section: App
+Homepage: http://alleon.name/packet/batterycontrol/
+Description: Иконка зарядки аккумулятора в процентах в статусбаре. Только для OS 3.x.
+Author: David Ashman (Stimpy5050) <dashman@gmail.com>
+Depiction: http://www.newapps.ru/depiction/batterycontrol.html
+Name: Battery Control
+Sponsor: NewApps.ru <http://www.newapps.ru>
+
+Package: name.alleon.batterypercent
+Version: 1.1
+Architecture: iphoneos-arm
+Maintainer: Alleon <andjerk@gmail.com>
+Pre-Depends: firmware (= 3.0)
+Depends: name.alleon.logorepo
+Filename: debs/158325.deb
+Size: 2158
+MD5sum: cc1e468fa8a3d653ff1d3a964508427f
+SHA1: d757523f7cd404ffa28b85183453ddaf22ac759b
+SHA256: 56f05a6e277ba46457abb70e891a2709e7ee07443ed9d5df32f415ea68a18e04
+Section: App
+Homepage: http://alleon.name/packet/batterypercent/
+Description: Цифровое отображение индикатора зарядки аккумулятора iPhone 2G/3G
+Author: fat <fat@skks.ru>
+Depiction: http://www.newapps.ru/depiction/batterypercent.html
+Name: Battery Percent for 2G/3G
+Sponsor: NewApps.ru <http://www.newapps.ru>
+
+Package: name.alleon.blackra1napp
+Version: 1.5-5
+Architecture: iphoneos-arm
+Maintainer: Alleon <andjerk@gmail.com>
+Depends: name.alleon.logorepo
+Filename: debs/158329.deb
+Size: 94466
+MD5sum: 0aaa66e43e0fd8dbd0c730f20359049c
+SHA1: 2d37c4cc68918ef12f219ab9935170a7548ceeb0
+SHA256: 90e2d3a7741547c5e9fc89bf6d24ebeb12e9a4dfcd37140079c7afa8a094d320
+Section: App
+Homepage: http://alleon.name/packet/blackra1napp/
+Description: Альтернативный установщик приложений.
+Author: Atomic
+Depiction: http://www.newapps.ru/depiction/blackra1napp.html
+Name: Blackra1n App
+Sponsor: NewApps.ru <http://www.newapps.ru>
+
+Package: name.alleon.blackra1nrootfix
+Version: 1.0
+Architecture: iphoneos-arm
+Maintainer: Alleon <andjerk@gmail.com>
+Installed-Size: 2158
+Pre-Depends: firmware (>=3.1)
+Depends: name.alleon.logorepo
+Filename: debs/158337.deb
+Size: 2410
+MD5sum: c7b70450e353eb3c32d2c2b00688100b
+SHA1: c662b1c9e392379038c86c06fb9576c84a340078
+SHA256: 36b85c6b7e2a1026948384724fe0729e0ac6848e1f3efbd8e35cd4a7dc05b537
+Section: App
+Priority: optional
+Homepage: http://www.newapps.ru/?p=964
+Description: Патч, дающий возможность с помощью USB-шнура, к доступу в root-раздел. Please reboot your device after install!
+Author: Alleon <andjerk@gmail.com>
+Depiction: http://www.newapps.ru/depiction/blackra1nrootfix.html
+Name: Blackra1n root fix
+Sponsor: NewApps.ru <http://www.newapps.ru>
+
+Package: name.alleon.blacksn0w
+Version: 1
+Architecture: iphoneos-arm
+Maintainer: Alleon <andjerk@gmail.com>
+Filename: debs/158343.deb
+Size: 6270
+MD5sum: 0754a8e859ab64cae95d5f301620c00a
+SHA1: dfa9de2ba6d4989ba0db0df80f44567b30e8277f
+SHA256: ccd9237d298796b3133a2118d2f66bd8768af0e03e18fdfc617c03cf94d7e676
+Section: App
+Homepage: http://alleon.name/packet/blacksn0w/
+Description: Анлок для модема 05.11.07 (iPhone 3G/3Gs) от Geohot.
+Author: George Hotz (geohot) <blackra1n.support@gmail.com>
+Depiction: http://www.newapps.ru/depiction/blacksn0w.html
+Name: blacksn0w
+Sponsor: NewApps.ru <http://www.newapps.ru>
+
+Package: name.alleon.blacksn0wos4
+Version: 1.2
+Architecture: iphoneos-arm
+Maintainer: Alleon <andjerk@gmail.com>
+Installed-Size: 60
+Pre-Depends: firmware (= 3.1.2) | firmware (= 3.1.3) | firmware (= 4.0)
+Depends: coreutils-bin, coreutils
+Conflicts: blacksn0w, blacksn0wRC2-1, blacksn0wRC2s, blacksn0wRC2gm, blacksn0wRC2
+Filename: debs/158356.deb
+Size: 9420
+MD5sum: 2755b609c64fef61ab7040ba78cdb09f
+SHA1: 1c01fa1fa00f1079d4628d5a505656a7634603e2
+SHA256: ae9d4695037a5bd6a611c7122bf03a1a26637da52d25c732b165ae3d3e772ce5
+Section: App
+Homepage: http://alleon.name/packet/blacksn0wos4
+Author: George Hotz (geohot) <blackra1n.support@gmail.com>
+Blacksn0wos4description: Анлок модема 05.11.07 для iPhone 3G/3Gs c прошивкой iOS 4.
+Depiction: http://www.newapps.ru/depiction/blacksn0wos4.html
+Name: blacksn0w RC2 for iOS 4
+Sponsor: NewApps.ru <http://www.newapps.ru>
+
+Package: name.alleon.calibration
+Version: 1.0
+Architecture: iphoneos-arm
+Maintainer: alleon <andjerk@gmail.com>
+Installed-Size: 2868
+Depends: name.alleon.logorepo
+Filename: debs/158364.deb
+Size: 2858
+MD5sum: 8d617209b20bded52e477a00dcf1a750
+SHA1: af0823534d297c488454d43be05821b714bef860
+SHA256: f5040fa48580feb0695637c2fb2a60641aefdc79a28989a9b9b3f03d216f924b
+Section: App
+Homepage: http://www.newapps.ru/?p=1144
+Description: Меню "Touch". Понадобится для калибровки тачскрина.
+Author: Nodex
+Depiction: http://www.newapps.ru/depiction/calibration.html
+Name: Calibration
+Sponsor: NewApps.ru <http://www.newapps.ru>
+
+Package: name.alleon.calibri
+Version: 1.0
+Architecture: iphoneos-arm
+Maintainer: alleon <andjerk@gmail.com>
+Installed-Size: 2868
+Depends: name.alleon.logorepo
+Filename: debs/158373.deb
+Size: 1394824
+MD5sum: e75a1c50f77071e0e56450ee695916f0
+SHA1: f1c75e75b50c1e63fa8e4f301ca41e96803fc4a0
+SHA256: 4219ccf0bce18359c7fbb2a6b5c97850b72e4b88b3c4b7cc5e28102c14106cd3
+Section: App
+Homepage: http://alleon.name/packet/calibri/
+Description: Системный шрифт Calibri
+Author: Santtiaga
+Depiction: http://www.newapps.ru/depiction/calibri.html
+Name: Font Calibri
+Sponsor: NewApps.ru <http://www.newapps.ru>
+
+Package: name.alleon.carrierlogo
+Version: 1.1
+Architecture: iphoneos-arm
+Essential: no
+Maintainer: alleon <andjerk@gmail.com>
+Installed-Size: 999
+Pre-Depends: firmware (<= 3.1.3)
+Depends: name.alleon.logorepo
+Filename: debs/158377.deb
+Size: 26266
+MD5sum: 0e852476bf4a1aab882bf04f4d8ca286
+SHA1: 868c28a4a50a41b37488ad554cadf3ac47fa97b9
+SHA256: 755726492620fb6ce6940a3d8fdbf237ff9b923e15e495673e1d1961f0db4bf8
+Section: App
+Priority: optional
+Homepage: http://alleon.name/packet/carrierlogo/
+Description: Логотипы операторов сотовой связи.
+Author: iPhoneApps
+Depiction: http://www.newapps.ru/depiction/carrierlogo.html
+Name: Carrier Logo
+Sponsor: NewApps.ru <http://www.newapps.ru>
+
+Package: name.alleon.carrierlogo421
+Version: 1.0
+Architecture: iphoneos-arm
+Essential: no
+Maintainer: alleon <andjerk@gmail.com>
+Installed-Size: 80
+Pre-Depends: firmware (>= 4.2)
+Depends: name.alleon.logorepo
+Filename: debs/158385.deb
+Size: 27674
+MD5sum: ca97b952de2c9ffadb17755e5da5c204
+SHA1: e8b3701792ef4d68d94cf885fba26baf682dc015
+SHA256: acdac963b7bc7daa6020a81b660430d3660879240729f8ae43541f60812656b3
+Section: App
+Priority: optional
+Homepage: http://alleon.name/packet/carrierlogo421/
+Description: Логотипы российских операторов сотовой связи.
+Author: Alleon
+Depiction: http://www.newapps.ru/depiction/carrierlogo421.html
+Name: Carrier Logo for iOS 4.2.1
+Sponsor: NewApps.ru <http://www.newapps.ru>
+
+Package: name.alleon.carrierlogoapps
+Version: 1.1
+Architecture: iphoneos-arm
+Essential: no
+Maintainer: alleon <andjerk@gmail.com>
+Depends: name.alleon.logorepo
+Filename: debs/158391.deb
+Size: 11662
+MD5sum: 373baee054ddc118eae3256543bc580c
+SHA1: 64db126e5f748aea1ebaee7e7213fe93cb3e27f5
+SHA256: 80d31d8733bb4c9cf92699c8ab6937102cfa537a8bee1c884d67f73162f5dc73
+Section: Mod
+Priority: optional
+Homepage: http://alleon.name/packet/carrierlogoapps/
+Description: Логотип iPhoneApps вместо логотипа оператора сотовой связи.
+Author: !NFERNO
+Depiction: http://www.newapps.ru/depiction/carrierlogoapps.html
+Name: Carrier Logo Apps
+Sponsor: NewApps.ru <http://www.newapps.ru>
+
+Package: name.alleon.categoriessb
+Version: 1.4
+Architecture: iphoneos-arm
+Maintainer: BigBoss <bigboss@thebigboss.org>
+Depends: com.bigboss.categories (>=2.29), mobilesubstrate, firmware (>=3.0)
+Filename: debs/158399.deb
+Size: 24614
+MD5sum: 1c83bb8eb4ad8a6f2443d78b0c946cac
+SHA1: 24d3ae665492be4fe5c6a3df3f96a38731b05be0
+SHA256: 5d2e02666f5b3bd409dc7a5bbdffc58b9d56a02284fb23c854254fbc8ca2b901
+Section: App
+Homepage: http://alleon.name/packet/categoriessb/
+Description: Приложение, которое позволяет расположить иконки программ на iPhone по категориям
+Author: Lance Fetters (ashikase) <gaizin@gmail.com>
+Depiction: http://www.newapps.ru/depiction/categoriessb.html
+Name: CategoriesSB
+Sponsor: NewApps.ru <http://www.newapps.ru>
+
+Package: name.alleon.ccpatch43x
+Version: 4.x-2
+Architecture: iphoneos-arm
+Maintainer: Alleon <andjerk@gmail.com>
+Pre-Depends: firmware (>= 4.0)
+Filename: debs/158404.deb
+Size: 32522
+MD5sum: 3232e1f85fc11675928d72afa8f28ffb
+SHA1: 3f132d906d0d1a4aae089516dd1694c0bccfb773
+SHA256: 39ae28117297770b849afd5981e23baeabc0b852ecf26a1684e9a9ea743c204a
+Section: Mod
+Homepage: http://www.newapps.ru
+Description: Патч дает возможность для  установки неподписанных файлов carrier.plist. Только для iPhone 3G/3GS/4 с установленной iOS 4.x!!
+Author: wortel@CyDevice
+Depiction: http://www.newapps.ru/depiction/ccpatch43x.html
+Name: CommCenterPatch wortel 4.x
+Sponsor: NewApps.ru <http://www.newapps.ru>
+
+Package: name.alleon.changebatpercent
+Version: 1.0
+Architecture: iphoneos-arm
+Maintainer: alleon <andjerk@gmail.com>
+Installed-Size: 2158
+Pre-Depends: firmware (>=3.0)
+Depends: name.alleon.logorepo
+Filename: debs/158410.deb
+Size: 400858
+MD5sum: dd785e98ff4451089edce848d9e978f7
+SHA1: eb2e0432c5d65bb0c3e7727f437f8e8d1a3c90f7
+SHA256: 6d4ecd278363cea56864b3f1fa3acd0e4aa49aa3377e3b885270f3ef9d015767
+Section: App
+Priority: optional
+Homepage: http://alleon.name/packet/changebatpercent/
+Description: Теперь стандартные иконки уровня зарядки аккумулятора с процентами.
+Author: Alleon
+Depiction: http://www.newapps.ru/depiction/changebatpercent.html
+Name: Change Battery Icon II
+Sponsor: NewApps.ru <http://www.newapps.ru>
+
+Package: name.alleon.changebatteryicon
+Version: 1.0
+Architecture: iphoneos-arm
+Maintainer: alleon <andjerk@gmail.com>
+Installed-Size: 2158
+Pre-Depends: firmware (>=3.0)
+Depends: name.alleon.logorepo
+Filename: debs/158416.deb
+Size: 42092
+MD5sum: a535bfffab81fae4e0cb21ec65c0afe3
+SHA1: 6a88f0e12aa1b20ebd313f59795eebf9db1159b8
+SHA256: 63825a48354b6db34feae9d41d3485933378f4b2b875b68c7d361ac41df1be72
+Section: App
+Priority: optional
+Homepage: http://alleon.name/packet/changebatteryicon/
+Description: Замена стандартных иконок уровня зарядки аккумулятора.
+Author: Alleon
+Depiction: http://www.newapps.ru/depiction/changebatteryicon.html
+Name: Change Battery Icon
+Sponsor: NewApps.ru <http://www.newapps.ru>
+
+Package: name.alleon.chatpic
+Version: 1.0
+Architecture: iphoneos-arm
+Maintainer: Alleon <andjerk@gmail.com>
+Installed-Size: 16
+Depends: firmware(>= 3.0), mobilesubstrate
+Filename: debs/158425.deb
+Size: 5276
+MD5sum: 489f1cc6cf606061a767a857ce1f9f50
+SHA1: 9f8d48a5fe901da0a17ab86bdfea6c42f31291f4
+SHA256: 5a3f83263d42eb4534adc911e8d8b91c7fdb964d86a3652ce5e6aabb0d258464
+Section: Mod
+Description: Твик, добавляющий иконку фото из Контактов в смс сообщениях.
+Author: James Magahern <james@magahern.com>
+Depiction: http://www.newapps.ru/depiction/chatpic.html
+Name: ChatPic
+Sponsor: NewApps.ru <http://www.newapps.ru>
+
+Package: name.alleon.corona
+Version: 1.0-1
+Architecture: iphoneos-arm
+Maintainer: Alleon <andjerk@gmail.com>
+Depends: firmware (= 5.0.1), coreutils-bin, cy+model.ipad (= 1.1) | cy+model.iphone (= 2.1) | cy+model.iphone (= 3.1) | cy+model.iphone (= 3.3) | cy+model.ipod (= 3.1) | cy+model.ipod (= 4.1)
+Filename: debs/158432.deb
+Size: 45610
+MD5sum: ae5d219a2304adf0da7c93d51f44a2c9
+SHA1: 40bea3caa4f727e49a8a73f415b3543e0ffb70dc
+SHA256: 1b6b2d1be9742e3c6e4adfcdb48088e5e56744b4d2c69f29d387ea319eed4ab9
+Section: Mod
+Priority: optional
+Description: Непривязанный джейлбрейк на основе эксплойта, найденного pod2g.
+Author: Chronic-Dev Team <info@chronic-dev.com>
+Depiction: http://www.newapps.ru/depiction/corona.html
+Name: Corona 5.0.1 Untether
+Sponsor: NewApps.ru <http://www.newapps.ru>
+
+Package: name.alleon.cydialer
+Version: 0.9.30-1
+Architecture: iphoneos-arm
+Maintainer: Alleon <andjerk@gmail.com>
+Depends: mobilesubstrate (>= 0.9.3005-1), cydget (>= 0.9.3090)
+Filename: debs/158441.deb
+Size: 24890
+MD5sum: bc6d081e6c43033860e601db7e7ff65a
+SHA1: 630cea8675b30c0cd63701d252146cd943a088aa
+SHA256: 4b540b03e26824880493dc224be856f1a72dc3620db858fd4d6c46d70dce8a38
+Section: Mod
+Homepage: http://alleon.name/packet/cydialer
+Description: Плагин, позволяющий совершать звонки с локскрина.
+Author: Jay Freeman (saurik) <saurik@saurik.com>
+Depiction: http://www.newapps.ru/depiction/cydialer.html
+Name: Cydialer
+Sponsor: NewApps.ru <http://www.newapps.ru>
+
+Package: name.alleon.cyntact
+Version: 1.4.2-1
+Architecture: iphoneos-arm
+Maintainer: Alleon <andjerk@gmail.com>
+Depends: mobilesubstrate (>= 0.9.2587-1), sqlite3-lib
+Filename: debs/158448.deb
+Size: 13350
+MD5sum: a2698c81625a16244a7bf8b410af6313
+SHA1: 023d3fb661b6076a047e252af02c35f18f86333d
+SHA256: d2fe03da9809611734d6af022fd01473c302ffc85ee30f74462e6ef9f8f49533
+Section: App
+Priority: optional
+Homepage: http://alleon.name/packet/cyntact
+Description: Cyntact позволяет добавлять фотки в стандартные Контакты
+Author: Jay Freeman (saurik) <saurik@saurik.com>
+Depiction: http://www.newapps.ru/depiction/cyntact.html
+Name: Cyntact
+Sponsor: NewApps.ru <http://www.newapps.ru>
+
+Package: name.alleon.dashboardipad
+Version: 1.0-1
+Architecture: iphoneos-arm
+Maintainer: Alleon <andjerk@gmail.com>
+Pre-Depends: firmware (>= 3.2)
+Filename: debs/158454.deb
+Size: 2962108
+MD5sum: 38ce3a3904efe26ffa1b65c8f8b181b2
+SHA1: b0bcba2689146dc34dfe9dc6c9c319e54ce01e53
+SHA256: c175d16d9c36d253b1b32cff66683cc5e4512a06b76ea0006365f4917ef2b2fc
+Section: App
+Homepage: http://www.newapps.ru/?p=8
+Description: Реализация функции Dashboard (виджеты) с Mac OS на iPad.
+Author: hongrich <hong.rich@gmail.com>
+Depiction: http://www.newapps.ru/depiction/dashboard.html
+Name: Dashboard for iPad
+Sponsor: NewApps.ru <http://www.newapps.ru>
+
+Package: name.alleon.dejavu
+Version: 1.0
+Architecture: iphoneos-arm
+Maintainer: alleon <andjerk@gmail.com>
+Installed-Size: 2868
+Pre-Depends: firmware (<= 3.1.3)
+Depends: name.alleon.logorepo
+Filename: debs/158463.deb
+Size: 1197592
+MD5sum: 2e5ea282801c472616e597757805c373
+SHA1: 963d53948488c14be61c964f497808e3afbbc0e6
+SHA256: 48afcaeaac3e085cc3a01ac6b4c5ef981d47fbb18d697b90b6fc4698fa176119
+Section: App
+Homepage: http://alleon.name/packet/dejavu/
+Description: Системный шрифт DejaVu
+Author: Kniaz
+Depiction: http://www.newapps.ru/depiction/dejavu.html
+Name: Font DejaVu
+Sponsor: NewApps.ru <http://www.newapps.ru>
+
+Package: name.alleon.displayrecorder
+Version: 1.2.3-1
+Architecture: iphoneos-arm
+Maintainer: Alleon <andjerk@gmail.com>
+Installed-Size: 888
+Depends: mobilesubstrate, preferenceloader (>= 2.0), libactivator (>= 1.4.5), gdata-objectivec-client, firmware (>= 3.0), openssl, gsc.opengles-2, firmware (<< 4.4)
+Filename: debs/158470.deb
+Size: 406584
+MD5sum: 88356a356477622d9818080cf0d0a01c
+SHA1: 7769e94ff35bad0a0b3bdb0c0f7a430479aa127d
+SHA256: d1f32e3fd36b9db0233fa055293e67734a0d0da9b7be04eaa6ef68a5a4a34238
+Section: App
+Description: Display Recorder – пишем видео с экрана iPhone.
+Author: Ryan Petrich <rpetrich@gmail.com>
+Depiction: http://www.newapps.ru/depiction/displayrecorder.html
+Name: Display Recorder
+Sponsor: NewApps.ru <http://www.newapps.ru>
+
+Package: name.alleon.facebreak
+Version: 1.12
+Architecture: iphoneos-arm
+Maintainer: Alleon <andjerk@gmail.com>
+Installed-Size: 45
+Pre-Depends: firmware (>= 4.0), gsc.venice, gsc.telephony
+Depends: mobilesubstrate (>= 0.9.3228-1), preferenceloader
+Filename: debs/158516.deb
+Size: 15056
+MD5sum: 2d3c35bfc8e9aed50b9abafad4e2f5b8
+SHA1: a92f8ab611df5236b57c099c8d3257581dbe54ee
+SHA256: 1496dc692eb628fa348e3f55043e7030ae06c50e60a74ad7423396428280a265
+Section: Mod
+Homepage: http://www.newapps.ru/?p=234
+Description: FaceBreak - приложение для iPhone, позволяющее делать видео-звонки через 3G.
+Author: Shaul Eini <facebreak.cydia@gmail.com>
+Depiction: http://www.newapps.ru/depiction/facebreak.html
+Name: FaceBreak
+Sponsor: NewApps.ru <http://www.newapps.ru>
+
+Package: name.alleon.firecreaded
+Version: 1.0
+Architecture: iphoneos-arm
+Essential: no
+Maintainer: Alleon <andjerk@gmail.com>
+Pre-Depends: winterboard
+Filename: debs/158532.deb
+Size: 36706300
+MD5sum: e13fb1df183d7d7b5c1298769209a583
+SHA1: 76f92f3805ebab4d8d78ccff9cc7ee537c741553
+SHA256: 029775d1ee3ca2a5e68b98c0f8dfe15ca19f1ff28e9494d45de290366fcd1137
+Section: Theme
+Priority: optional
+Homepage: http://alleon.name/packet/firecreaded/
+Description: Тема оформления вашего iPhone с фазной анимацией, голосовыми кнопками и убойным рингтоном.
+Author: Smolkа и Garnizonа
+Depiction: http://www.newapps.ru/depiction/firecreaded.html
+Name: Fire Creaded Theme
+Sponsor: NewApps.ru <http://www.newapps.ru>
+
+Package: name.alleon.firewall
+Version: 1.1
+Architecture: iphoneos-arm
+Maintainer: Alleon <andjerk@gmail.com>
+Installed-Size: 692
+Pre-Depends: firmware (>= 3.0)
+Depends: mobilesubstrate
+Filename: debs/158536.deb
+Size: 495928
+MD5sum: 4c1528cdd40a6b4a19fd421eb34cbb70
+SHA1: 7700bd667a627849173bc2313b09adb77d22d892
+SHA256: 8a4e4b842e6f8bc298eee1a8c3841d3ddf60ebe5b662fe3edf1b9737b71eb74b
+Section: Mod
+Homepage: http://alleon.name/packet/firewall
+Description: Межсетевой экран для iPhone.
+Author: Yllier <YllierDev@googlemail.com>
+Depiction: http://www.newapps.ru/depiction/firewall.html
+Name: Firewall iP
+Sponsor: NewApps.ru <http://www.newapps.ru>
+
+Package: name.alleon.folderenhancer
+Version: 1.5.3-1
+Architecture: iphoneos-arm
+Maintainer: Alleon <andjerk@gmail.com>
+Installed-Size: 328
+Depends: firmware (>= 4.0), firmware (<< 6.0), mobilesubstrate, preferenceloader (>= 2.0.2-1), com.chpwn.iconsupport (>= 1.7.3)
+Conflicts: jp.ashikase.multiiconmover (<< 1.0.5), net.limneos.foldersinfolders, com.chpwn.infinifolders, com.yllier.foldercloser, com.chpwn.gridlock (<< 1.2), com.chpwn.infiniboard (<< 1.6), net.r-ch.iconoclasm (<< 1.7)
+Filename: debs/158541.deb
+Size: 89164
+MD5sum: 9fee14c29a746441b1485c4fead3c08b
+SHA1: 2e9a27b23f8d71d503ebec1fbee3836525a620be
+SHA256: 31ab8aa83a468b7d74402f259965d2950f0ad47170896732f23f3ef6b5e6bc7f
+Section: Mod
+Homepage: http://alleon.name/packet/folderenhancer/
+Description: FolderEnhancer - расширяем функционал папок.
+Author: Lance Fetters (ashikase) <gaizin@gmail.com>
+Depiction: http://www.newapps.ru/depiction/folderenhancer.html
+Icon: file:///Library/PreferenceBundles/FolderEnhancerSettings.bundle/icon@2x.png
+Name: FolderEnhancer
+Sponsor: NewApps.ru <http://www.newapps.ru>
+
+Package: name.alleon.fontclock
+Version: 1.0
+Architecture: iphoneos-arm
+Maintainer: Alleon <andjerk@gmail.com>
+Installed-Size: 190
+Pre-Depends: firmware (>= 3.0)
+Depends: name.alleon.logorepo
+Filename: debs/158545.deb
+Size: 27288
+MD5sum: d21adf6e690dfc24583845ee3ef84927
+SHA1: 373b221a134ddbbd6b0de1dcbe44c03bbdce4548
+SHA256: e499d0c085f931fffbbbe9c4fb87bceecbf9a421f2b1f1e2a0c8558766ea10db
+Section: App
+Priority: optional
+Homepage: http://alleon.name/packet/fontclock/
+Description: Меняем шрифт часов на локскрине.
+Author: Alleon
+Depiction: http://www.newapps.ru/depiction/fontclock.html
+Name: Font Clock
+Sponsor: NewApps.ru <http://www.newapps.ru>
+
+Package: name.alleon.fontpack1
+Version: 1.0
+Architecture: iphoneos-arm
+Maintainer: alleon <andjerk@gmail.com>
+Installed-Size: 2868
+Depends: name.alleon.logorepo
+Filename: debs/158549.deb
+Size: 836086
+MD5sum: e73dace6641c09737bb2353087a849d3
+SHA1: 7603667b7f19129ddfd5fc3b251249dddb044d55
+SHA256: e2fe53ea3bd4a2007dac0a89cc0bdee66ab461a8a0855b60a1b6c023aa9f7467
+Section: App
+Homepage: http://alleon.name/packet/fontpack1/
+Description: Замена системного шрифта, шрифта калькулятора, шрифта заметок и шрифта набора номера.
+Author: moto_moders
+Depiction: http://www.newapps.ru/depiction/fontpack1.html
+Name: Font Pack 1
+Sponsor: NewApps.ru <http://www.newapps.ru>
+
+Package: name.alleon.forwardfix
+Version: 1.0
+Architecture: iphoneos-arm
+Maintainer: alleon <andjerk@gmail.com>
+Installed-Size: 6,3
+Pre-Depends: firmware (< 4.0)
+Depends: name.alleon.logorepo
+Filename: debs/158554.deb
+Size: 4002
+MD5sum: d73305b10d7d9a864cd07e3212d50e62
+SHA1: a0f4d3b9431d7e4888dbdd6a06d06d4e0a333df4
+SHA256: 08590926e623f6a8c4010a27b43e8e35af19ec1432b99f9d27f2c3023bfa9e4d
+Section: Mod
+Homepage: http://www.newapps.ru/?p=856
+Description: ForwardFix убирает сообщение при вызове "Включена переадресация вызовов"
+Author: Alleon
+Depiction: http://www.newapps.ru/depiction/forwardfix.html
+Name: ForwardFix
+Sponsor: NewApps.ru <http://www.newapps.ru>
+
+Package: name.alleon.frash
+Version: 0.01
+Architecture: iphoneos-arm
+Maintainer: Ozzapoo (Jeremy)
+Depends: gsc.armv7
+Filename: debs/158558.deb
+Size: 39221938
+MD5sum: 9a0d4533ae8441dd5a28809e5ca7c2c5
+SHA1: a0300118a7df19b17b770a4b47b3479730a983c2
+SHA256: c32a41edef9e8c024f295eacd63fb77c59b91f43be75221cbc0d93354bba98a3
+Section: App
+Priority: optional
+Homepage: http://alleon.name/packet/frash
+Description: Плагин для поддержки Adobe Flash в Safari. Пока только для iPad.
+Depiction: http://www.newapps.ru/depiction/frash.html
+Name: Frash for iPad
+Sponsor: NewApps.ru <http://www.newapps.ru>
+
+Package: name.alleon.fulldate
+Version: 1.3
+Architecture: iphoneos-arm
+Maintainer: alleon <andjerk@gmail.com>
+Installed-Size: 5,7
+Pre-Depends: firmware (>=3.0)
+Depends: name.alleon.logorepo
+Filename: debs/158567.deb
+Size: 1482
+MD5sum: 8884dede8850ff31ea172f15bf326f61
+SHA1: 18abbd034b8cd89601f131a27fdee9de49222332
+SHA256: 4e836f50afceaca676374ee538d57d5a162eb8d63ad1f5c284322ba94d916329
+Section: Mod
+Priority: optional
+Homepage: http://www.newapps.ru/?p=1132
+Description: Полная дата на лок-скрине и winterboard.
+Author: Alleon
+Depiction: http://www.newapps.ru/depiction/fulldate.html
+Name: Full Date
+Sponsor: NewApps.ru <http://www.newapps.ru>
+
+Package: name.alleon.fulldate4
+Version: 1.0
+Architecture: iphoneos-arm
+Maintainer: alleon <andjerk@gmail.com>
+Installed-Size: 5,7
+Pre-Depends: firmware (>=4.0)
+Depends: name.alleon.logorepo
+Filename: debs/158581.deb
+Size: 1500
+MD5sum: 1b19d3d2338eac5941a024bdbbcfbf87
+SHA1: ef04cb8cc689b5a5f0035742bdc5109414ddf7ee
+SHA256: 9fae0ad2ef22b274036dd3fb48a87aa958842044e6539d23e6d70155844502dc
+Section: Mod
+Priority: optional
+Homepage: http://www.newapps.ru/?p=1132
+Description: Полная дата на лок-скрине и winterboard.
+Author: Alleon
+Depiction: http://www.newapps.ru/depiction/fulldate4.html
+Name: Full Date for iOS 4
+Sponsor: NewApps.ru <http://www.newapps.ru>
+
+Package: name.alleon.fulldateipad
+Version: 1.0
+Architecture: iphoneos-arm
+Maintainer: alleon <andjerk@gmail.com>
+Installed-Size: 5,7
+Pre-Depends: firmware (>=4.0)
+Depends: name.alleon.logorepo
+Filename: debs/158585.deb
+Size: 1672
+MD5sum: 72c1692def52849f14903bc2cd216db8
+SHA1: 1c02f6c953a4b3ca7e8e5a9ad957d65daab563e2
+SHA256: 16fc289fefcab3bf91fe180e53679375b4e4b78489f633f6d21fbf94ed6bd76d
+Section: Mod
+Priority: optional
+Homepage: http://www.newapps.ru/?p=1989
+Description: Полная дата на лок-скрине iPad.
+Author: Alleon
+Depiction: http://www.newapps.ru/depiction/fulldateipad.html
+Name: Full Date for iPad
+Sponsor: NewApps.ru <http://www.newapps.ru>
+
+Package: name.alleon.furiousmod
+Version: 1.1.0
+Architecture: iphoneos-arm
+Maintainer: Alleon <andjerk@gmail.com>
+Depends: mobilesubstrate (>= 0.9.3209-1), firmware (>= 4.0), name.alleon.logorepo
+Filename: debs/158592.deb
+Size: 145626
+MD5sum: bf4324668526a0e33505346251d882cf
+SHA1: 0e677b28bd7ac18fa8feb8ee920aeb820936193a
+SHA256: 4b768edd1311b31b1b9fc8950a97f701f500520ea3ad44b781f5fea2178e9e1a
+Section: Mod
+Priority: essential
+Homepage: http://www.newapps.ru/
+Description: FuriousMod - утилита для полного автоматического режима анлока с помощью Gevey SIM.
+Author: FuriousMod <info@furiousmod.com>
+Depiction: http://www.newapps.ru/depiction/furiousmod.html
+Name: FuriousMod
+Sponsor: NewApps.ru <http://www.newapps.ru>
+
+Package: name.alleon.fuzzybandpatch
+Version: 1.02
+Architecture: iphoneos-arm
+Maintainer: alleon <andjerk@gmail.com>
+Depends: com.peacefulinsanity.fuzzyband
+Filename: debs/158597.deb
+Size: 1068
+MD5sum: b5ee75c4a0c6e76f05f0f85eeda2d93b
+SHA1: 6060f222821b45dfd1505fe07930d6fd1b9ad15c
+SHA256: 87b649dcbeb0ac82b5382e92b5a57a6e59a7663e7269767f1d599c3771491717
+Section: Mod
+Homepage: http://alleon.name/packet/fuzzybandpatch
+Description: Патч для даунгрейда версии модема 06.15 до версии 05.13. Только для iPhone 3G c bootloader 5.8
+Author: dmp <andjerk@gmail.com>
+Depiction: http://www.newapps.ru/depiction/fuzzybandpatch.html
+Name: Fuzzyband patch 06.15
+Sponsor: NewApps.ru <http://www.newapps.ru>
+
+Package: name.alleon.gamecenter41
+Version: 1.0
+Architecture: iphoneos-arm
+Maintainer: Alleon <andjerk@gmail.com>
+Pre-Depends: firmware (>= 4.1)
+Depends: name.alleon.logorepo
+Filename: debs/158603.deb
+Size: 682610
+MD5sum: de9212d9533d164a0478431fa9b1e27f
+SHA1: 86dab9d84c56316b52cfdd549cf6f98a6a23f1df
+SHA256: e31b0fb719bd6796d009a1b5837c2f913cb2307f6ea7c4d88bf8564d3785032d
+Section: App
+Homepage: http://alleon.name/packet/gamecenter41/
+Description: Gamecenter на iPhone 3G iOS 4.1
+Author: Alegz
+Depiction: http://www.newapps.ru/depiction/gamecenter41.html
+Name: Gamecenter for iOS 4.1(iPhone 3G)
+Sponsor: NewApps.ru <http://www.newapps.ru>
+
+Package: name.alleon.gamecenter421
+Version: 1.0
+Architecture: iphoneos-arm
+Maintainer: Alleon <andjerk@gmail.com>
+Pre-Depends: firmware (>= 4.2.1)
+Depends: name.alleon.logorepo
+Filename: debs/158608.deb
+Size: 793790
+MD5sum: 1a2d40eb3318c84dbb8db61664ee5c62
+SHA1: 4a69c951e42db72452d9474ba67d1c1f8f87fdfe
+SHA256: a85f6a5c8c8e7329856d12c925af811a8145ca1a6aa1cf20ad6c0a8a77dee082
+Section: App
+Homepage: http://www.newapps.ru/?p=934
+Description: Gamecenter на iPhone 3G iOS 4.2.1
+Author: Alleon
+Depiction: http://www.newapps.ru/depiction/gamecenter421.html
+Name: Gamecenter for iOS 4.2.1(iPhone 3G)
+Sponsor: NewApps.ru <http://www.newapps.ru>
+
+Package: name.alleon.gridlock
+Version: 2.0.5
+Architecture: iphoneos-arm
+Maintainer: Alleon <andjerk@gmail.com>
+Installed-Size: 152
+Pre-Depends: firmware (<< 3.2) | firmware (>= 4.0)
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader (>= 2.2.2), com.chpwn.iconsupport (>= 1.9.0-2), firmware (>= 3)
+Conflicts: com.chpwn.gridlock
+Replaces: com.chpwn.gridlock
+Filename: debs/158614.deb
+Size: 35230
+MD5sum: 8aded857b01d2b3d81233594d2602a23
+SHA1: 3a446f862f84971fdd4c9c2b3e60db7505c49dc2
+SHA256: a42401d46c8cc5bafb3f74659912e9313a8fa7c0646b2a2925fd87fff107e377
+Section: App
+Description: Твик позволяет свободно расставлять иконки по спрингборду в любом порядке, а не строго одна за одной.
+Author: chpwn <support@chpwn.com>
+Depiction: http://www.newapps.ru/depiction/gridlock.html
+Name: Gridlock 2.0
+Sponsor: NewApps.ru <http://www.newapps.ru>
+
+Package: name.alleon.heinrichb
+Version: 1.0
+Architecture: iphoneos-arm
+Maintainer: Alleon <andjerk@gmail.com>
+Installed-Size: 2868
+Depends: name.alleon.logorepo
+Filename: debs/158617.deb
+Size: 857206
+MD5sum: 7d33a07a9dd5dba3a51fcf2d69152504
+SHA1: f7d9b77f3e82e70877decac81c2cea7784fc8900
+SHA256: cfc3aa319040167bdb94cfd1f751e3c600a85d913b18fd88e0cf609403365786
+Section: App
+Homepage: http://alleon.name/packet/heinrichb/
+Description: Системный шрифт HeinrichB
+Author: JwNick
+Depiction: http://www.newapps.ru/depiction/heinrichb.html
+Name: Font HeinrichB
+Sponsor: NewApps.ru <http://www.newapps.ru>
+
+Package: name.alleon.hidedock
+Version: 1.0
+Architecture: iphoneos-arm
+Maintainer: Alleon <andjerk@gmail.com>
+Installed-Size: 20
+Pre-Depends: firmware (> 4.2.1)
+Depends: name.alleon.logorepo
+Filename: debs/158622.deb
+Size: 1190
+MD5sum: 65b4e9d1d85377e2acb04c0430ed1177
+SHA1: b154ad21f102aebb30f104b107f85a210df7dab6
+SHA256: 09a93de2bf8eba8d6e8de74b2679e1ff217dea8e346b0633bfc820a3050b648e
+Section: Mod
+Homepage: http://www.newapps.ru/?p=2085
+Description: Прячем Dock. Внимание! Перед установкой твика, убираем иконки из Дока!!!
+Author: b.sasha thx @salevin
+Depiction: http://www.newapps.ru/depiction/hidedock.html
+Name: Hide Dock
+Sponsor: NewApps.ru <http://www.newapps.ru>
+
+Package: name.alleon.hohlomablack
+Version: 1.0.0
+Architecture: iphoneos-arm
+Essential: no
+Maintainer: Alleon <andjerk@gmail.com>
+Installed-Size: 2867
+Pre-Depends: winterboard
+Filename: debs/158626.deb
+Size: 2957394
+MD5sum: 53e4c00a19d543a50105e4aff6b63986
+SHA1: 9b95b870a8f4819b4dc8fd41d12285ccc35c449f
+SHA256: da872c3f70418ef07ecef2bb7b289c4b92ada69b7ff508c4f9c6204828cfb664
+Section: Theme
+Priority: optional
+Homepage: http://alleon.name/packet/hohlomablack/
+Description: Тема Хохлома Black
+Author: iannius
+Depiction: http://www.newapps.ru/depiction/hohlomablack.html
+Name: Hohloma Black Theme
+Sponsor: NewApps.ru <http://www.newapps.ru>
+
+Package: name.alleon.hohlomatheme
+Version: 1.0.0
+Architecture: iphoneos-arm
+Essential: no
+Maintainer: Alleon <andjerk@gmail.com>
+Installed-Size: 2867
+Pre-Depends: winterboard
+Filename: debs/158631.deb
+Size: 2190640
+MD5sum: f6f9dc52c34dd2fce28ebc1390c19c4c
+SHA1: 6a1042bafd3c80b8c0e8591db02225dd47e6305e
+SHA256: a4abd930d4bb36bed8a881584edb0db7e254e27c3b1061863f8940627fc9190c
+Section: Theme
+Priority: optional
+Homepage: http://alleon.name/packet/hohlomatheme/
+Description: Тема Хохлома.
+Author: CMTD
+Depiction: http://www.newapps.ru/depiction/hohlomatheme.html
+Name: Hohloma Theme
+Sponsor: NewApps.ru <http://www.newapps.ru>
+
+Package: name.alleon.humorrings
+Version: 1.0
+Architecture: iphoneos-arm
+Maintainer: Alleon <andjerk@gmail.com>
+Filename: debs/158634.deb
+Size: 691348
+MD5sum: 175e193309eb3daac8eb1f6076755eff
+SHA1: a1c1ca467fd10d935f927e740b704cb045ffbd8c
+SHA256: ac3b6406182ffc7d0b767a71a3cb4476b6042c089ab8b245bf9add52a3c4d466
+Section: Ringtone
+Homepage: http://www.newapps.ru/?p=605
+Description: Юмор-рингтоны.
+Author: Alleon <andjerk@gmail.com>
+Depiction: http://www.newapps.ru/depiction/humorrings.html
+Name: Humor Ringtones.
+Sponsor: NewApps.ru <http://www.newapps.ru>
+
+Package: name.alleon.hunnypot
+Version: 4
+Architecture: iphoneos-arm
+Maintainer: Alleon <andjerk@gmail.com>
+Filename: debs/158637.deb
+Size: 5832
+MD5sum: fff32c9a69c8a8e60b990fdbbc8160f2
+SHA1: eb80db241ad1823ccd3ef2d8927e436fb7df4432
+SHA256: adbe9de22ed21e2cee1e48f6fa3300e9b100f6e5ca7b952a2d99ae3c30346cdd
+Section: Mod
+Priority: optional
+Description: Патч, решающий проблему с iBooks.
+Author: comex <comexk@gmail.com>
+Depiction: http://www.newapps.ru/depiction/hunnypot.html
+Name: iBooks Fix
+Sponsor: NewApps.ru <http://www.newapps.ru>
+
+Package: name.alleon.hunspell
+Version: 1.2.8-1
+Architecture: iphoneos-arm
+Maintainer: Alleon <andjerk@gmail.com>
+Filename: debs/158642.deb
+Size: 1355454
+MD5sum: 57dfa8b53afb1a9f75e7105896e9a5e1
+SHA1: ef12f2a2fcd4230cd7cf80cdb798632900c1e2d1
+SHA256: 6d37f1410484293f8d762c9b5a81e6c87c618904f47f8ea956bcb17901e340b1
+Section: Mod
+Priority: optional
+Homepage: http://alleon.name/packet/hunspell/
+Description: Hunspell - мод проверки орфографии.
+Depiction: http://www.newapps.ru/depiction/hunspell.html
+Name: Hunspell
+Sponsor: NewApps.ru <http://www.newapps.ru>
+
+Package: name.alleon.hunspell-dict-ru-ru
+Version: 2004-04-06-1
+Architecture: iphoneos-arm
+Maintainer: Alleon <andjerk@gmail.com>
+Depends: name.alleon.hunspell
+Filename: debs/158645.deb
+Size: 468058
+MD5sum: e9344f1e1210f7696b958061b8a25d2b
+SHA1: ce7fe1c5f9d3a1743d454a0b43cbb1072e36a74d
+SHA256: 40a31b4ce0d8fd3e62eecd04a3652e57880d42b90b6f6a09b18d72dfcb637953
+Section: App
+Homepage: http://alleon.name/packet/hunspell-dict-ru-ru
+Description: Русский словарь для Hunspell
+Depiction: http://www.newapps.ru/depiction/hunspell-dict-ru-ru.html
+Name: Russian (Russia) Hunspell Dictionary
+Sponsor: NewApps.ru <http://www.newapps.ru>
+
+Package: name.alleon.ibirthdays
+Version: 2.0
+Architecture: iphoneos-arm
+Maintainer: Alleon <andjerk@gmail.com>
+Depends: mobilesubstrate (>= 0.9.2560-1)
+Filename: debs/158650.deb
+Size: 228672
+MD5sum: 916493fb7258182886c1b7d28fd01ef1
+SHA1: 4fd08a5de490c0f027f73cf51b5c82230f651606
+SHA256: 1f7c674cb094ec2861f180c8cf8b257293ec9a566fd40a4be04b4994352d7045
+Section: App
+Priority: optional
+Homepage: http://alleon.name/packet/ibirthdays
+Description: iBirthdays - приложение, напоминающее о Днях Рождения ваших контактов.
+Author: Daniel (hdsq2) <daniel@iblacklist.com.br>
+Depiction: http://www.newapps.ru/depiction/ibirthdays.html
+Name: iBirthdays
+Sponsor: NewApps.ru <http://www.newapps.ru>
+
+Package: name.alleon.iblacklist
+Version: 4.3-1
+Architecture: iphoneos-arm
+Maintainer: Alleon <andjerk@gmail.com>
+Pre-Depends: dpkg (>= 1.13.25-5)
+Depends: mobilesubstrate, shell-cmds, firmware(<< 4.0) | libstatusbar
+Filename: debs/158653.deb
+Size: 2981814
+MD5sum: 0539e4f43868f160dc7087a7238d9772
+SHA1: 28ceea143e0266d05dbe1c79483153589fa5a59e
+SHA256: 70a3625a16ce982a7de1d46cbb8be9a51813eb8c2d78568fa24cbd69835aec0c
+Section: App
+Priority: optional
+Description: iBlackList - приложение, которое позволяет создавать белый и черный списки для ваших звонков и SMS сообщений.
+Author: spektro and hdsq2 <support@iblacklist.com.br>
+Depiction: http://www.newapps.ru/depiction/iblacklist.html
+Name: iBlacklist
+Sponsor: NewApps.ru <http://www.newapps.ru>
+
+Package: name.alleon.ibluenova
+Version: 2.0.1
+Architecture: iphoneos-arm
+Maintainer: Alleon <andjerk@gmail.com>
+Filename: debs/158658.deb
+Size: 582390
+MD5sum: 490ad0f002a76b0640ed7c5f4069b5c8
+SHA1: 6b713510b35b16fff57cac946275fc41d8327107
+SHA256: 623f7abe8d3711d358dd367500179c6784181a40903cdb70981a47dc50c594f2
+Section: App
+Homepage: http://alleon.name/packet/ibluenova
+Description: iBlueNova - новая версия iBluetooth.
+Author: MeDevil <info@medevil.net>
+Depiction: http://www.newapps.ru/depiction/ibluenova.html
+Icon: file:///Applications/iBlueNova.app/Icon.png
+Name: iBlueNova
+Sponsor: NewApps.ru <http://www.newapps.ru>
+
+Package: name.alleon.ibluetooth30
+Version: 1.0.8
+Architecture: iphoneos-arm
+Maintainer: Alleon <andjerk@gmail.com>
+Depends: name.alleon.logorepo
+Filename: debs/158661.deb
+Size: 286358
+MD5sum: 0ab7b5c7d10c34672c749b1fb04d3f64
+SHA1: 5de3c60a5b153ac692249fbb55be4aad17e3d13a
+SHA256: 922f9985bc69c601610beac6ab19e4c2ea3647c89d9ec0f4abf7c6a83035cda6
+Section: Mod
+Homepage: http://www.newapps.ru
+Description: Приложение для передачи файлов по протоколу bluetooth.
+Author: BeYouriPhone
+Depiction: http://www.newapps.ru/depiction/ibluetooth30.html
+Name: iBluetooth3.0
+Sponsor: NewApps.ru <http://www.newapps.ru>
+
+Package: name.alleon.iclassic
+Version: 1.0
+Architecture: iphoneos-arm
+Maintainer: Alleon <andjerk@gmail.com>
+Installed-Size: 432
+Conflicts: net.epelaez.iclassic
+Filename: debs/158665.deb
+Size: 269568
+MD5sum: 67abdbfe36428e081cf85687908c057c
+SHA1: 86618bb85c94d6a140aa38188374c476da1ca7f6
+SHA256: 9466316851e045f93b89acff6effb61c8cec6056a74fe62aef4c8de127adcdf5
+Section: App
+Homepage: http://alleon.name/packet/iclassic/
+Description: iClassic - приложение эмитирующее интерфейс iPod Classic.
+Author: Pelaez
+Depiction: http://www.newapps.ru/depiction/iclassic.html
+Name: iClassic
+Sponsor: NewApps.ru <http://www.newapps.ru>
+
+Package: name.alleon.iclassniki
+Version: 1.9.3
+Architecture: iphoneos-arm
+Maintainer: Alleon <andjer@gmail.com>
+Installed-Size: 854
+Filename: debs/158675.deb
+Size: 520712
+MD5sum: c74246377eaae0d74f62515083c0f0f4
+SHA1: c2013150358005c4fd64538e9872c1b90147f233
+SHA256: 55e29fdc1173c53e9f1e8e89b3917389f95b236536ca8d03c11c68b2222d23bc
+Section: App
+Homepage: http://www.newapps.ru/?p=824
+Description: iClassniki - одноклассники для iPhone.
+Author: Gal <iclassniki@gmail.com>
+Depiction: http://www.newapps.ru/depiction/iclassniki.html
+Name: iClassniki
+Sponsor: NewApps.ru <http://www.newapps.ru>
+
+Package: name.alleon.ifile
+Version: 2.0.1-1
+Architecture: iphoneos-arm
+Maintainer: Alleon <andjerk@gmail.com>
+Installed-Size: 18780
+Depends: file-cmds, zip, unzip, p7zip, gzip, bzip2, unrar, diskdev-cmds, name.alleon.logorepo
+Filename: debs/158680.deb
+Size: 8941132
+MD5sum: 911e4f6de8389dcd7b833294845d0ec0
+SHA1: baabf76691cc9a3c4992a5988cce8cdc9642f14f
+SHA256: fdc3dc200b50de2594d7327be1c71d95068c275ba50c9fc43f96e9cf402061c9
+Section: App
+Homepage: http://alleon.name/packet/ifile
+Description: iFile – файловый менеджер. С помощью программы можно просматривать и редактировать различные файлы, в том числе и PDF. Умеет работать с ZIP архивами. Поддерживает отправку файлов по e-mail.
+Author: Carsten Heinelt <ifile@iphone.heinelt.eu>
+Depiction: http://www.newapps.ru/depiction/ifile.html
+Icon: file:///Applications/iFile.app/Icon.png
+Name: iFile
+Sponsor: NewApps.ru <http://www.newapps.ru>
+
+Package: name.alleon.igoogler
+Version: 1.0
+Architecture: iphoneos-arm
+Maintainer: Alleon <andjerk@gmail.com>
+Installed-Size: 264
+Filename: debs/158689.deb
+Size: 230118
+MD5sum: 84e1c05fb00fb482372b9759c92529a8
+SHA1: e6266560c8a0eb1c234d5073568f9fc3c38c3ccc
+SHA256: 48a86e9041494dd94e6f986346beba23d21026fd44aa50e1462daa16f605c005
+Section: App
+Homepage: http://alleon.name/packet/igoogler/
+Description: Приложение, в котором доступны 10 служб Google, таких как Gmail, Google Calendar, Youtube, Google Reader, и т.д.
+Author: Suhaib Alfaqeeh <itsiphoneboston@gmail.com>
+Depiction: http://www.newapps.ru/depiction/igoogler.html
+Name: iGoogler
+Sponsor: NewApps.ru <http://www.newapps.ru>
+
+Package: name.alleon.infinidock
+Version: 1.6-1
+Architecture: iphoneos-arm
+Maintainer: Alleon <andjerk@gmail.com>
+Installed-Size: 60
+Pre-Depends: firmware (>= 3.0)
+Depends: mobilesubstrate, preferenceloader (>= 1.1)
+Conflicts: com.saurik.iphone.fid, com.weiphone.setwallpaper3, com.macciti.6icondock, com.imario.supremepreferencesthree
+Filename: debs/158695.deb
+Size: 22640
+MD5sum: e0b850771f6378057d9806c55510a4c7
+SHA1: 2c107555daf980cf27ae09c2f11dce5c67e8a30f
+SHA256: 98ae41a247e4758a14627a4e54045ad5da17d544c26491c1be8b207133176843
+Section: App
+Homepage: http://alleon.name/packet/infinidock>
+Description: Infinidock - утилита, которая позволяет установить в Dock любое количество иконок.
+Author: chpwn <infinidock@xuzz.net>
+Depiction: http://www.newapps.ru/depiction/infinidock.html
+Name: Infinidock
+Sponsor: NewApps.ru <http://www.newapps.ru>
+
+Package: name.alleon.inspell
+Version: 1.2.0
+Architecture: iphoneos-arm
+Installed-Size: 90
+Depends: mobilesubstrate, name.alleon.hunspell, name.alleon.hunspell-dict-ru-ru, firmware (>= 3.0)
+Filename: debs/158702.deb
+Size: 44632
+MD5sum: 49799c0f2f503fa5e327afa76459b5be
+SHA1: 19171990c55a8c7863fbeeb9bc9bf9148bb33c40
+SHA256: f01b4190225bb9a0f63f295b48ced4ffed4fd01903c25d0795d81ba8a44b3765
+Section: Mod
+Priority: optional
+Homepage: http://alleon.name/packet/inspell/
+Description: InSpell - проверка орфографии на вашем iPhone.
+Author: Ryan Petrich <rpetrich@gmail.com>
+Depiction: http://www.newapps.ru/depiction/inspell.html
+Icon: file:///Library/Inspell/icon-large.png
+Maintailer: Alleon <andjerk@gmail.com>
+Name: Inspell
+Sponsor: NewApps.ru <http://www.newapps.ru>
+
+Package: name.alleon.intelliscreen
+Version: 11:2.95.4.1
+Architecture: iphoneos-arm
+Essential: no
+Maintainer: Alleon <andjerk@gmail.com>
+Depends: openssl,mobilesubstrate,name.alleon.intellishared (>= 2.91.1)
+Filename: debs/158707.deb
+Size: 1135818
+MD5sum: efc93b48d5ce909e984f2ddf0d534e56
+SHA1: 1f670c4f10a66b562f043ba52f0c22a26f806d9f
+SHA256: ef42ca5d3bc9b9052670a58d9efbaab21bcbdb9af1ab98392e10ff1b0c30e27b
+Section: App
+Priority: standard
+Homepage: http://alleon.name/packet/intelliscreen
+Description: Приложение, которое выводит на дисплей, находящийся в режиме “Slide To Unlock”, разного рода информацию, среди которой, Календарь, Email, СМС-сообщения, Новости, Погода и спортивные События.
+Author: Intelliborn <bugs@intelliborn.com>
+Depiction: http://www.newapps.ru/depiction/intelliscreen.html
+Iconname: IntelliScreen
+Name: IntelliScreen
+Sponsor: NewApps.ru <http://www.newapps.ru>
+Support: http://support.intelliborn.com
+Versionssupported: 2.01,2.1,2.2,2.2.1
+
+Package: name.alleon.intellishared
+Version: 3.1.2-1
+Architecture: iphoneos-arm
+Maintainer: Studguy1
+Filename: debs/158713.deb
+Size: 158018
+MD5sum: 91359117cfb733f245acc836b7d313d2
+SHA1: 531ef668ad4d23d13a1cc236bce05fc3dd67c7e8
+SHA256: baec8dcd2473fdfbb48b811115f3c107d109153a1e5ba00f4c69e0b3ee8184ce
+Section: App
+Priority: standard
+Homepage: http://alleon.name/packet/intellishared
+Description: Общие компоненты для использования c продуктами Intelliborn.
+Depiction: http://www.newapps.ru/depiction/intellishared.html
+Iconname: IntelliShared
+Id: 0
+Name: IntelliShared
+Requireslicense: false
+Requiresrespring: true
+Sponsor: NewApps.ru <http://www.newapps.ru>
+Versionssupported: 2.01,2.1,2.2,2.2.1
+
+Package: name.alleon.ios4theme
+Version: 1.2
+Architecture: iphoneos-arm
+Essential: no
+Maintainer: Alleon <andjerk@gmail.com>
+Installed-Size: 782
+Pre-Depends: winterboard
+Filename: debs/158721.deb
+Size: 582936
+MD5sum: 61ae88e931066dfcb55d9407f64e478d
+SHA1: 34cd1efd89ae0f603323833eabcbad3546a7284a
+SHA256: 08d376b34dbbcff2ccb5f882663c882c66e4b3b202ab681662344ef983fcdcd6
+Section: Theme
+Priority: optional
+Homepage: http://alleon.name/packet/ios4theme/
+Description: Новая тема iOS 4 Complete для WinterBoard.
+Author: Nicholas Krecklow
+Depiction: http://www.newapps.ru/depiction/ios4theme.html
+Name: iOS 4 Theme
+Sponsor: NewApps.ru <http://www.newapps.ru>
+
+Package: name.alleon.iphoneblack
+Version: 2.0.1
+Architecture: iphoneos-arm
+Essential: no
+Maintainer: Alleon <andjerk@gmail.com>
+Installed-Size: 2867
+Pre-Depends: winterboard
+Filename: debs/158726.deb
+Size: 2471434
+MD5sum: 679df28318d70abb8f34c06bcb8b3483
+SHA1: 42a192315bf78ec04ab5fabea3fed33dc1c03d55
+SHA256: 24f5800cf82e7a62df2110c9cd1d0d3b5c04c00cc9029e41c3bb4c89abc66a8f
+Section: Theme
+Priority: optional
+Homepage: http://alleon.name/packet/iphoneblack/
+Description: Тема "Черный iPhone".
+Author: Davvido
+Depiction: http://www.newapps.ru/depiction/iphoneblack.html
+Name: Black iPhone Theme
+Sponsor: NewApps.ru <http://www.newapps.ru>
+
+Package: name.alleon.iphonedelivery
+Version: 0.3.6.3
+Architecture: iphoneos-arm
+Maintainer: Alleon <andjerk@gmail.com>
+Pre-Depends: firmware (>= 3.0)
+Depends: mobilesubstrate (>= 0.9.3072), coreutils, sqlite3
+Filename: debs/158729.deb
+Size: 57090
+MD5sum: 16728fa0bb85d72a222e95f7503834c7
+SHA1: f70fbbfa211feef94866482d94b39e6dc002a12e
+SHA256: 7fccedd4947cde9fd893a3dab55b802f335db7369630f94ab99c0e7e5c070080
+Section: Mod
+Priority: optional
+Homepage: http://alleon.name/packet/iphonedelivery/
+Description: Добавляет функцию отчета о доставке SMS/MMS.
+Author: François Guillemé <francois@guilleme.net>
+Depiction: http://www.newapps.ru/depiction/iphonedelivery.html
+Name: iPhoneDelivery
+Sponsor: NewApps.ru <http://www.newapps.ru>
+
+Package: name.alleon.iprotect
+Version: 1.1
+Architecture: iphoneos-arm
+Maintainer: Alleon <andjerk@gmail.com>
+Depends: name.alleon.logorepo, mobilesubstrate
+Filename: debs/158735.deb
+Size: 186582
+MD5sum: b2980bb9c58f2eda2819fe77c1cd7c7c
+SHA1: 8e68bf72ff0337eb93ed33286a1e00c6eee77a32
+SHA256: c54ea7ec46a065d0693eff3fc00ed11b01d5128e1051007ef06fe3902f86cb22
+Section: App
+Priority: Standard
+Homepage: http://alleon.name/packet/iprotect/
+Description: iProtect - программа, призванная защищать вашу личную информацию.
+Depiction: http://www.newapps.ru/depiction/iprotect.html
+Icon: file:///Applications/iProtect.app/icon.png
+Name: iProtect
+Sponsor: NewApps.ru <http://www.newapps.ru>
+
+Package: name.alleon.irealsms
+Version: 3.0
+Architecture: iphoneos-arm
+Maintainer: SpiritOfLogic <andjerk@gmail.com>
+Depends: mobilesubstrate, firmware (>= 3.0)
+Conflicts: com.spiritoflogic.irealsms, irealsms2, irealquicksms, com.spiritoflogic.irealsms2.rockyourphone, com.spiritoflogic.irealquicksms.rockyourphone
+Filename: debs/158742.deb
+Size: 366666
+MD5sum: ebc9f16e83094ce0c69a06e7f577ba85
+SHA1: b9ba0480bea198e6db2821e706c4812207c155db
+SHA256: 8c0e40fc3579988adedb2e2eb762d9089c7bcf9e1c9a7e003078f823a05a3414
+Section: App
+Homepage: http://alleon.name/packet/irealsms/
+Description: iRealSMS 3.0 - программа, полностью заменяющая стандартный смс-клиент на iphone, с увеличенными функциями.
+Author: Alleon <andjerk@gmail.com>
+Depiction: http://www.newapps.ru/depiction/irealsms.html
+Icon: file:///Applications/iRealSMS.app/Icon.png
+Name: iRealSMS 3.0
+Sponsor: NewApps.ru <http://www.newapps.ru>
+
+Package: name.alleon.iremix
+Version: 1.04
+Architecture: iphoneos-arm
+Maintainer: Alleon <andjerk@gmail.com>
+Depends: mobilesubstrate
+Filename: debs/158748.deb
+Size: 143072
+MD5sum: f3f3553f6078b5cd0af1a3166ab0176b
+SHA1: 3c5e038043e0e09dd2566b9c067efa2ba06727df
+SHA256: 5c95f977ee90b88e9edff23e678db2206535e90a433556ccde92f777699a98eb
+Section: App
+Homepage: http://alleon.name/packet/iremix
+Description: iRemix - программа, расширяющая функции плеера на iPhone.
+Author: Efiko Software <support@efksoft.com>
+Depiction: http://www.newapps.ru/depiction/iremix.html
+Name: iRemix
+Sponsor: NewApps.ru <http://www.newapps.ru>
+
+Package: name.alleon.ischeduler
+Version: 1.3.3
+Architecture: iphoneos-arm
+Maintainer: Alleon <andjerk@gmail.com>
+Installed-Size: 1133
+Depends: firmware (>= 3.0), mobilesubstrate
+Replaces: com.mcleaner.atimetool
+Filename: debs/158756.deb
+Size: 534946
+MD5sum: 8b03659ca6fad3846a760d3f1412b79d
+SHA1: ac754f3d324b38e6727c5bda84fd118fc9d251d0
+SHA256: 1b6e99139cd19110639e7f085e204615150b0b28e8e73be21a1eb25ee2eaa09b
+Section: App
+Description: iScheduler - средство интеллектуальной автоматизации для iPhone.
+Author: niufenfen <niu-fenfen@hotmail.com>
+Depiction: http://www.newapps.ru/depiction/ischeduler.html
+Name: iScheduler
+Sponsor: NewApps.ru <http://www.newapps.ru>
+
+Package: name.alleon.jeanstheme
+Version: 1.0
+Architecture: iphoneos-arm
+Essential: no
+Maintainer: Alleon <andjerk@gmail.com>
+Installed-Size: 2867
+Pre-Depends: winterboard
+Filename: debs/158761.deb
+Size: 1064372
+MD5sum: 478f7b654b760492d8b8b1fb372cbbaf
+SHA1: 192af877350052e9c5b905dfeff7e7d250b15c87
+SHA256: 02e168cff1461f938414f53f71ed04f2c28bb724b61541b49fec019bcf844eeb
+Section: Theme
+Priority: optional
+Homepage: http://alleon.name/packet/jeanstheme/
+Description: Нет наверное ничего лучше, чем старые, удобные слегка потертые джинсы.
+Author: 7themes
+Depiction: http://www.newapps.ru/depiction/jeanstheme.html
+Name: Jeans Theme
+Sponsor: NewApps.ru <http://www.newapps.ru>
+
+Package: name.alleon.leathertheme
+Version: 1.0
+Architecture: iphoneos-arm
+Essential: no
+Maintainer: Alleon <andjerk@gmail.com>
+Installed-Size: 2867
+Pre-Depends: winterboard
+Filename: debs/158767.deb
+Size: 1498698
+MD5sum: 61856a6d6aa54151b6deedbe505b21ba
+SHA1: df9832d0ff383774e03b8bd699d67af40e7e0030
+SHA256: 1435deaacfd2beecb415652d0086123924c2914f36fd0fca1afe935976895cba
+Section: Theme
+Priority: optional
+Homepage: http://alleon.name/packet/leathertheme/
+Description: Кожаные чехлы для iPhone, чертовски привлекательный аксессуар и почему бы интерфейсу не соответствовать чехлу или задней накладке?
+Author: 7themes
+Depiction: http://www.newapps.ru/depiction/leathertheme.html
+Name: Leather Theme
+Sponsor: NewApps.ru <http://www.newapps.ru>
+
+Package: name.alleon.leonardotheme
+Version: 1.0
+Architecture: iphoneos-arm
+Essential: no
+Maintainer: Alleon <andjerk@gmail.com>
+Installed-Size: 2867
+Pre-Depends: winterboard
+Filename: debs/158774.deb
+Size: 964810
+MD5sum: aa61b49271863467590762c1da8ea621
+SHA1: 4fde01d85fca6533002b20329b1e220af4b9e986
+SHA256: d55ab40301b3450090dbb0d31aed9a18c324675b4acaa567e46ce7ca4c2b1847
+Section: Theme
+Priority: optional
+Homepage: http://alleon.name/packet/leonardotheme/
+Description: Тема Леонардо Да Винчи.
+Author: 7themes
+Depiction: http://www.newapps.ru/depiction/leonardotheme.html
+Name: Leonardo Theme
+Sponsor: NewApps.ru <http://www.newapps.ru>
+
+Package: name.alleon.locallapstore
+Version: 1.4-1
+Architecture: iphoneos-arm
+Maintainer: Alleon <andjerk@gmail.com>
+Depends: firmware (>= 5.1.1), mobilesubstrate, preferenceloader
+Filename: debs/158781.deb
+Size: 70988
+MD5sum: 3b10e337b341950510d4cad5a5dd4de9
+SHA1: 7a2645697965c139a440c752b0af789f68e77eb5
+SHA256: 4d513193ece5e04a9f26018f57dea47fdbb88b0b266c45dac6c91016b94f199a
+Section: App
+Priority: optional
+Description: Покупки в приложениях бесплатно. Аналог IAPFree.
+Author: anondev
+Depiction: http://www.newapps.ru/depiction/locallapstore.html
+Name: LocallAPStore
+Sponsor: NewApps.ru <http://www.newapps.ru>
+
+Package: name.alleon.locktopus
+Version: 1.1
+Architecture: iphoneos-arm
+Maintainer: Alleon <andjerk@gmail.com>
+Installed-Size: 144
+Depends: mobilesubstrate, preferenceloader
+Filename: debs/158786.deb
+Size: 42556
+MD5sum: 4804917cddacb6e5abb3d0b070030a56
+SHA1: 936ced7b4a4600ecb93edcef2407f9e45ad11f15
+SHA256: 0ca4be55354fc580aad2697dca1fa7aaf598b8fb87943fab45151f87dbc41fca
+Section: Mod
+Priority: optional
+Description: Locktopus - утилита, которая позволяет быстро и легко установить пароль на запуск всех приложений.
+Author: John Heaton & Coleman Stavish <jheaton.dev@gmail.com>
+Depiction: http://www.newapps.ru/depiction/locktopus.html
+Name: Locktopus
+Sponsor: NewApps.ru <http://www.newapps.ru>
+
+Package: name.alleon.logorepo
+Version: 1.1
+Architecture: iphoneos-arm
+Essential: no
+Maintainer: alleon <andjerk@gmail.com>
+Installed-Size: 43
+Recommends: cydia
+Filename: debs/158790.deb
+Size: 39662
+MD5sum: 9077922abd8307fafe798b10122070c4
+SHA1: 077f086bd3a25392088ec682b2feb47be928b1fe
+SHA256: 957fab0aa27eda63f13b710db403040ddd92f499fadaf39de9ad9d7578691ea8
+Section: App
+Priority: optional
+Description: Alleon repo logo
+Author: Alleon <andjerk@gmail.com>
+Depiction: http://www.newapps.ru/depiction/logorepo.html
+Name: Repo Icon
+Sponsor: NewApps.ru <http://www.newapps.ru>
+
+Package: name.alleon.makeitmine
+Version: 2.1
+Architecture: iphoneos-arm
+Maintainer: Alleon <andjerk@gmail.com>
+Filename: debs/158798.deb
+Size: 47592
+MD5sum: b376d912cbf95c6bf786741acb304179
+SHA1: 1db68e19705e39896d5fb70b19a8a2b4baaae3ef
+SHA256: cab04d119f2686cc14ffb23e955b8646ab6453b25ec2fd7d8329d67aaccec628
+Section: Mod
+Homepage: http://alleon.name/packet/makeitmine/
+Description: Меняем название оператора сотовой связи.
+Author: Erica Sadun <apptapp@ericasadun.com>
+Depiction: http://www.newapps.ru/depiction/makeitmine.html
+Name: MakeItMine
+Sponsor: NewApps.ru <http://www.newapps.ru>
+
+Package: name.alleon.mattefusiongz
+Version: 3
+Architecture: iphoneos-arm
+Essential: no
+Maintainer: Alleon <andjerk@gmail.com>
+Pre-Depends: winterboard
+Depends: name.alleon.logorepo
+Filename: debs/158804.deb
+Size: 1792086
+MD5sum: 151f14d8aab1bce66bdda04c40a6871f
+SHA1: 2a85558236d189e5e3fadb6f29a27024c3f7f8b0
+SHA256: b20d3274bb5255c56c4bd5c83d4302b2143b7d01288543cc9db7216763988d06
+Section: Theme
+Priority: optional
+Homepage: http://alleon.name/packet/mattefusiongz
+Description: Тема MatteFusionGZ Iphone Theme V3 для Winterboard by ~gzalomoscoso.
+Author: ~gzalomoscoso
+Depiction: http://www.newapps.ru/depiction/mattefusiongz.html
+Name: MatteFusionGZ Iphone Theme
+Sponsor: NewApps.ru <http://www.newapps.ru>
+
+Package: name.alleon.metalra1napp
+Version: 1.1-7
+Architecture: iphoneos-arm
+Maintainer: Alleon <andjerk@gmail.com>
+Depends: name.alleon.logorepo
+Filename: debs/158811.deb
+Size: 337464
+MD5sum: e5d99a76ad43376aec3b48b3d4302607
+SHA1: 6861c13b296a22e75b15e7250c9a3b6848e22725
+SHA256: 1d7fba7761865ecbc689b0079af5fc101372d959dc4367d4c43e581eb2cd43f3
+Section: App
+Homepage: http://www.newapps.ru
+Description: Альтернативный установщик приложений.
+Author: Alleon
+Depiction: http://www.newapps.ru/depiction/metalra1napp.html
+Name: Metalra1nApp
+Sponsor: NewApps.ru <http://www.newapps.ru>
+
+Package: name.alleon.mobilenotifier
+Version: 0.3.1-1
+Architecture: iphoneos-arm
+Maintainer: Alleon <andjerk@gmail.com>
+Installed-Size: 788
+Depends: mobilesubstrate, libactivator (>= 1.4.6)
+Filename: debs/158818.deb
+Size: 664142
+MD5sum: 277d2dc3ca4b96e7a98427fa242db3ae
+SHA1: be0264e51b9e378d93dd5bfd0efe7fc27435bef9
+SHA256: 23380bfe91b4498abad5485727c759b599e6b18f827128478b3ac956cf73b632
+Section: Mod
+Homepage: http://www.newapps.ru/?p=1413
+Description: MobileNotifier - замена стандартных Push-уведомлений в iOS.
+Author: Peter Hajas
+Depiction: http://www.newapps.ru/depiction/mobilenotifier.html
+Name: MobileNotifier
+Sponsor: NewApps.ru <http://www.newapps.ru>
+
+Package: name.alleon.mobileterminal
+Version: 520-1
+Architecture: iphoneos-arm
+Maintainer: Alleon <andjerk@gmail.com>
+Installed-Size: 648
+Pre-Depends: dpkg (>= 1.14.25-8)
+Depends: bash, coreutils, ncurses, system-cmds
+Filename: debs/158828.deb
+Size: 241698
+MD5sum: e2a94b80a292c8780f4ef2c4193f6d24
+SHA1: 75f3a1c4dcf4409d45fdaa266d234638ebe4ec4b
+SHA256: bef1e836bba406743377187241d5c74df611ebb9c7727a78f4791ad31a7e04f8
+Section: App
+Priority: standard
+Homepage: http://alleon.name/packet/mobileterminal/
+Description: MobileTerminal - эмулятор терминала для iPhone OS. Совместимость с iOS 5.
+Author: MobileTerminal <mobileterminal@googlegroups.com>
+Depiction: http://www.newapps.ru/depiction/mobileterminal.html
+Name: MobileTerminal
+Sponsor: NewApps.ru <http://www.newapps.ru>
+
+Package: name.alleon.modemenuset
+Version: 2.2
+Architecture: iphoneos-arm
+Essential: no
+Maintainer: Alleon <andjerk@gmail.com>
+Installed-Size: 2867
+Pre-Depends: winterboard, firmware (=3.0)
+Filename: debs/158836.deb
+Size: 199288
+MD5sum: 1a72419994b4f207be55ae32cd2819e1
+SHA1: 60e4303164a77534e576666a59aa383c132abe95
+SHA256: 48b932a1c12ca6fab9783098796261639c08b570c7fe85578af7a53eedf6971e
+Section: Mod
+Priority: optional
+Homepage: http://alleon.name/packet/modemenuset/
+Description: Мод Меню "Настройки".
+Author: macsergey
+Depiction: http://www.newapps.ru/depiction/modemenuset.html
+Name: Mode Menu Settings OS 3.0
+Sponsor: NewApps.ru <http://www.newapps.ru>
+
+Package: name.alleon.movelstounlock
+Version: 1.5
+Architecture: iphoneos-arm
+Maintainer: Alleon <andjerk@gmail.com>
+Pre-Depends: mobilesubstrate, preferenceloader
+Conflicts: de.sirpreis.movelockscreentounlock
+Filename: debs/158843.deb
+Size: 20738
+MD5sum: d2d836edd1a3c3ee605671b63850f68c
+SHA1: c2ab9198c39a3d52502e0872bbf0f79bb7922889
+SHA256: 2b596d5feda3f0d5b6be64fe1cedf4326f8ee91300f886b8b3317e035b20563e
+Section: Mod
+Homepage: http://www.newapps.ru/?p=1998
+Description: Разблокировка экрана в стиле Android.
+Author: sirpreis <m@rio-preis.de>
+Depiction: http://www.newapps.ru/depiction/movelstounlock.html
+Name: Move LockScreen to Unlock
+Sponsor: NewApps.ru <http://www.newapps.ru>
+
+Package: name.alleon.mtgesturesipad
+Version: 1.0
+Architecture: iphoneos-arm
+Maintainer: Alleon <andjerk@gmail.com>
+Pre-Depends: firmware (>= 4.3.1)
+Depends: name.alleon.logorepo
+Filename: debs/158860.deb
+Size: 13578
+MD5sum: 55247a21c9112b44f9c16f126e847a10
+SHA1: 9b4a9a702c9e0e67dde5c4994f7b2ce108f9e866
+SHA256: aab7feb2708cac630e280ec918e05f7105b30beea235d775bf73083220cbf20d
+Section: App
+Description: Включаем Жесты многозадачности на iPad iOS 4.3.1.
+Author: Alleon <andjerk@gmail.com>
+Depiction: http://www.newapps.ru/depiction/mtgesturesipad.html
+Name: MT Gestures for iPad
+Sponsor: NewApps.ru <http://www.newapps.ru>
+
+Package: name.alleon.mtgesturesiphone
+Version: 1.01
+Architecture: iphoneos-arm
+Maintainer: Alleon <andjerk@gmail.com>
+Pre-Depends: firmware (= 4.3.1)
+Depends: name.alleon.logorepo
+Filename: debs/158866.deb
+Size: 14448
+MD5sum: 4dfe80ba235734e4b9cce54b9365c134
+SHA1: 7a24b4aa2fa63c1f6f1554e701d08de42cd58e5e
+SHA256: bf4e6fc30eeddfc987110ba660d25197220c5b5dc833101c88a916f1d309c8c8
+Section: App
+Description: Включаем Жесты многозадачности на iPhone iOS 4.3.1.
+Author: Alleon <andjerk@gmail.com>
+Depiction: http://www.newapps.ru/depiction/mtgesturesiphone.html
+Name: MT Gestures for iPhone
+Sponsor: NewApps.ru <http://www.newapps.ru>
+
+Package: name.alleon.multiexchange
+Version: 0.1
+Architecture: iphoneos-arm
+Maintainer: Alleon <andjerk@gmail.com>
+Pre-Depends: firmware (>= 3.0)
+Depends: mobilesubstrate
+Filename: debs/158872.deb
+Size: 4452
+MD5sum: ce3aeef1c210065cfee598f6eaa83c88
+SHA1: 82c51082240fb7cf90fb550c048a9a4c37af1155
+SHA256: 86f2db326bfc5b5a6c99b7e5791fc73ef731acf08c561d050f53e34555782064
+Section: Mod
+Description: MultiExchange способен синхронизировать iPhone с несколькими учетными записями Exchange.
+Author: Tom Zickel
+Depiction: http://www.newapps.ru/depiction/multiexchange.html
+Name: MultiExchange
+Sponsor: NewApps.ru <http://www.newapps.ru>
+
+Package: name.alleon.multifl0w
+Version: 2.1.6-1
+Architecture: iphoneos-arm
+Maintainer: Alleon <andjerk@gmail.com>
+Installed-Size: 220
+Depends: firmware(>= 3.0), mobilesubstrate, libactivator, preferenceloader
+Filename: debs/158878.deb
+Size: 105418
+MD5sum: 59663417c0023167d1649fa9ff6af8d2
+SHA1: ffb539045d4b171bf0a747c78162b3c4b26d7516
+SHA256: fab6875da53622eb300b1e372281a2047ccf717aa2ae8b2c30b423a3a5e86f71
+Section: App
+Priority: optional
+Homepage: http://alleon.name/packet/multifl0w
+Description: Многозадачность для iPhone.
+Author: Aaron Ash <support@multifl0w.com>
+Depiction: http://www.newapps.ru/depiction/multifl0w.html
+Icon: file:///Library/PreferenceBundles/multifl0wpreferences.bundle/multifl0wpreferences@2x.png
+Name: Multifl0w
+Sponsor: NewApps.ru <http://www.newapps.ru>
+
+Package: name.alleon.multitasking
+Version: 1.1
+Architecture: iphoneos-arm
+Maintainer: Alleon <andjerk@gmail.com>
+Pre-Depends: firmware (>= 4.2.1)
+Filename: debs/158887.deb
+Size: 2022
+MD5sum: ac0005c6ad3f55c5901e582c332e6afc
+SHA1: 0a4c5cf81cfd329bc9809ae0a79398d2fbe8e3a5
+SHA256: 12243e5123b34ce90361c36220f92a57da8b05af37bda19c75f59d0c2f15c9c7
+Section: App
+Priority: standard
+Homepage: http://www.newapps.ru/?p=70
+Description: Многозадачность,обои на спрингборд, процент заряда батареи
+Author: Alleon
+Depiction: http://www.newapps.ru/depiction/multitasking.html
+Name: Multitaskig for iPhone 3G (iOS 4.2.1)
+Sponsor: NewApps.ru <http://www.newapps.ru>
+
+Package: name.alleon.mywi
+Version: 4.0.99-3
+Architecture: iphoneos-arm
+Maintainer: Alleon <andjerk@gmail.com>
+Depends: mobilesubstrate, openssl (>= 0.9.8k-9)
+Conflicts: com.jft.pn, com.mywi
+Replaces: com.sinfuliphone.mywi, com.icausefx.mywi, com.mywi4, com.mywi, com.hackyouriphone.mywi
+Filename: debs/158897.deb
+Size: 507428
+MD5sum: b2227e3e6192a31fd118d11d5145f954
+SHA1: 4a2ece5e81d3b371f90fcb3ed15634bdd19a5dd9
+SHA256: 909f1a413ee4edfa91a235d1f0897651269aed177a8675a84c91e43d5493d346
+Section: App
+Homepage: http://alleon.name/packet/mywi
+Description: MyWi превращает ваш iPhone в WiFi маршрутизатор
+Author: Intelliborn
+Depiction: http://www.newapps.ru/depiction/mywi.html
+Name: MyWi (No Rock)
+Sponsor: NewApps.ru <http://www.newapps.ru>
+
+Package: name.alleon.narrowlock
+Version: 1.4.0
+Architecture: iphoneos-arm
+Maintainer: alleon <andjerk@gmail.com>
+Installed-Size: 25,2
+Pre-Depends: firmware (>=3.0)
+Depends: name.alleon.logorepo
+Filename: debs/158905.deb
+Size: 59208
+MD5sum: 8073604caa66e077b80d0030737c18de
+SHA1: bd6f491abe32f40fc9e886331485819a352701bc
+SHA256: 1716ef68081fbc496675e840a1a0bb2cfe5d5e678c2a8a5ce73925ccc6ade15f
+Section: App
+Priority: optional
+Homepage: http://www.newapps.ru/?p=959
+Description: Замена стандартного слайдера на узкий.
+Author: Alleon
+Depiction: http://www.newapps.ru/depiction/narrowlock.html
+Name: Narrow LockScreen
+Sponsor: NewApps.ru <http://www.newapps.ru>
+
+Package: name.alleon.neontheme
+Version: 1.0
+Architecture: iphoneos-arm
+Essential: no
+Maintainer: Alleon <andjerk@gmail.com>
+Installed-Size: 2867
+Pre-Depends: winterboard
+Filename: debs/158913.deb
+Size: 354540
+MD5sum: 23c3eb1e62769c9e067790a8e83fe588
+SHA1: 8f4d58433d89bdb89405cfd76c2ccfc0554fd11f
+SHA256: 1a143cebfc133b1b6c7f1781ba4aac1687905f393b2d07cf5f9591de0a56bab7
+Section: Theme
+Priority: optional
+Homepage: http://alleon.name/packet/neontheme/
+Description: Огни большого города, неоновые огни. Теперь они и на вашем iPhone...
+Author: 7themes
+Depiction: http://www.newapps.ru/depiction/neontheme.html
+Name: Neon Theme
+Sponsor: NewApps.ru <http://www.newapps.ru>
+
+Package: name.alleon.neutraface
+Version: 1.0
+Architecture: iphoneos-arm
+Maintainer: Alleon <andjerk@gmail.com>
+Installed-Size: 1812
+Depends: name.alleon.logorepo
+Filename: debs/158922.deb
+Size: 805746
+MD5sum: f8af843f206fdcfc9947f4eca6c4b3fe
+SHA1: 407410e6aad49831f9282542d0b4f32e375b757c
+SHA256: 60b3cbf96d71da3d4dbf8ff95c13254077a39a974f5f58acda5ca801d61f9807
+Section: App
+Homepage: http://alleon.name/packet/neutraface/
+Description: Системный шрифт NeutraFace
+Author: moto_modders
+Depiction: http://www.newapps.ru/depiction/neutraface.html
+Name: Font NeutraFace
+Sponsor: NewApps.ru <http://www.newapps.ru>
+
+Package: name.alleon.noaccessory
+Version: 1.0
+Architecture: iphoneos-arm
+Maintainer: Alleon <andjerk@gmail.com>
+Pre-Depends: firmware (>= 3.1)
+Depends: name.alleon.logorepo
+Filename: debs/158928.deb
+Size: 502838
+MD5sum: d9538476323bba37e1a69fe5647c7c5a
+SHA1: a9c263f84eaf8f9a579f7616a0a745641cb3557f
+SHA256: 92ab22c423f3ae0d07fc341ebc0c6ea4f8d82b0470150d58f0f94edbc176fb8b
+Section: Mod
+Homepage: http://www.newapps.ru/?p=1122
+Description: Убираем надоевшую надпись "Аксессуар не предназанчен для работы с iPhone"
+Author: Alleon <andjerk@gmail.com>
+Depiction: http://www.newapps.ru/depiction/noaccessory.html
+Name: Accessory not Supported
+Sponsor: NewApps.ru <http://www.newapps.ru>
+
+Package: name.alleon.notifierplus
+Version: 4.0-2
+Architecture: iphoneos-arm
+Maintainer: Alleon <andjerk@gmail.com>
+Depends: mobilesubstrate, firmware(>= 3.2), firmware(<< 4.0) | libstatusbar
+Conflicts: notifier
+Filename: debs/158937.deb
+Size: 277024
+MD5sum: b24429c8219fb8e2060c4f677460395c
+SHA1: fdfd78ff5bd86a002373b1d76fed0b261339c91e
+SHA256: 67082d45eb3b892e43f8d7d0140510da7cee868ce502211a3c5f846709b58d86
+Section: App
+Homepage: http://www.newapps.ru/?p=158
+Description: NotifierPlus дает возможность создавать и планировать напоминания для многих видов событий, которые происходили на Вашем устройстве и вы пропустили их.
+Depiction: http://www.newapps.ru/depiction/notifierplus.html
+Icon: file:///Applications/Notifier+.app/icon.png
+Name: NotifierPlus
+Sponsor: NewApps.ru <http://www.newapps.ru>
+
+Package: name.alleon.nyringtones
+Version: 1.0
+Architecture: iphoneos-arm
+Maintainer: alleon <andjerk@gmail.com>
+Filename: debs/158943.deb
+Size: 1330918
+MD5sum: ad8f81a7b014da03c95c81a111918017
+SHA1: 30164d26ee679c38bab9da76228fa6041b6cb2fe
+SHA256: 3c592a401ab6d182423f0d7eca6947d3597d098fda6702b1da4df0bac4a1d599
+Section: Ringtone
+Homepage: http://alleon.name/packet/nyringtones/
+Description: Новогодние рингтоны
+Author: Alleon
+Depiction: http://www.newapps.ru/depiction/nyringtones.html
+Name: New Year  Ringtones
+Sponsor: NewApps.ru <http://www.newapps.ru>
+
+Package: name.alleon.orbit
+Version: 1.0
+Architecture: iphoneos-arm
+Maintainer: Alleon <andjerk@gmail.com>
+Installed-Size: 108
+Pre-Depends: firmware (>= 3.0)
+Depends: mobilesubstrate, name.alleon.logorepo
+Filename: debs/158949.deb
+Size: 46866
+MD5sum: f7b085deb999f0d2d86abad72b16365d
+SHA1: d557dea8862d7d634d206fa07b021fbc967df7f1
+SHA256: bbdc83b17539c027da247442935c7126283c22535bd9bf63dd3ef036c98f9a38
+Section: App
+Homepage: http://alleon.name/packet/orbit/
+Description: Программа, которая реализует функцию Expose на iPhone/iPod.
+Author: Steven Troughton-Smith
+Depiction: http://www.newapps.ru/depiction/orbit.html
+Name: Orbit
+Sponsor: NewApps.ru <http://www.newapps.ru>
+
+Package: name.alleon.osxlionultimatum
+Version: 1.1
+Architecture: iphoneos-arm
+Maintainer: Alleon <andjerk@gmail.com>
+Depends: mobilesubstrate, com.wynd.dreamboard
+Filename: debs/158954.deb
+Size: 57603872
+MD5sum: 4087446d7425e17d09bd451e36578581
+SHA1: ed13d84fc59f478a53deff64dd3a03490f3f3f6e
+SHA256: ccff0085d9cb65c3317d27f12267f93d841a72b0760bf2668144bca34184d01f
+Section: Theme
+Description: Необычная тема, имитирующая на iPhone настольную OS X Lion.
+Author: Timothy Elliott (SirTimothy1) <SirTimothy1@gmail.com>
+Depiction: http://www.newapps.ru/depiction/osxlionultimatum.html
+Name: OS X Lion Ultimatum HD
+Sponsor: NewApps.ru <http://www.newapps.ru>
+
+Package: name.alleon.overboard
+Version: 1.2
+Architecture: iphoneos-arm
+Maintainer: Alleon <andjerk@gmail.com>
+Depends: mobilesubstrate, preferenceloader (>= 1.2), libactivator (>= 1.0), openssl
+Conflicts: overboard, name.alleon.orbit
+Replaces: overboard, name.alleon.orbit
+Filename: debs/158960.deb
+Size: 403014
+MD5sum: 87d10f74d068a32f11b784f7da9667c6
+SHA1: 9c5b836e33caad392323885ee34b386cb6772aa9
+SHA256: 9ad8176afed95f31323cd81561b748d28a384addab6c62a81678755e73551a06
+Section: App
+Priority: optional
+Homepage: http://alleon.name/packet/overboard/
+Description: OverBoard - аналог программы Orbit, но с большими настройками.
+Author: Ryan Petrich <rpetrich@gmail.com>
+Depiction: http://www.newapps.ru/depiction/overboard.html
+Name: OverBoard
+Sponsor: NewApps.ru <http://www.newapps.ru>
+
+Package: name.alleon.pandorahack
+Version: 0.4
+Architecture: iphoneos-arm
+Maintainer: Alleon <andjerk@gmail.com>
+Filename: debs/158966.deb
+Size: 1743098
+MD5sum: e83a50e236ef8a914488fc3de204d09d
+SHA1: 39591a57e9c962cedb0c2b52663c432aeccc19b9
+SHA256: 7db5779568777472efe215d43650293efb978fd9ccfd5e8eea04037e1ec71d01
+Section: Mod
+Description: Твик удаляет ограничения и рекламу на Pandora 3.1.4.
+Author: iHaxU
+Depiction: http://www.newapps.ru/depiction/pandorahack.html
+Name: Pandora v3.1.4 Skip Hack
+Sponsor: NewApps.ru <http://www.newapps.ru>
+
+Package: name.alleon.panorama
+Version: 1.1.3.0
+Architecture: iphoneos-arm
+Maintainer: Alleon <andjerk@gmail.com>
+Pre-Depends: mobilesubstrate, firmware (>= 3.0)
+Filename: debs/158973.deb
+Size: 5493978
+MD5sum: 4e72f8d7627877d2deb6ba41554e7d90
+SHA1: 4852c13cf59642c7e2058e6d309392e4aee8475f
+SHA256: a815cbcdfa0f875071239fcfa2798b18ed8bfd49d9d2a55b96df274d2ab5c8ac
+Section: App
+Homepage: http://alleon.name/packet/panorama
+Description: Panorama - программа, позволяющая использовать панорамные обои android os на вашем iphone\ipod.
+Author: David Ashman (Stimpy5050) <iphone-support@ashman.com>
+Depiction: http://www.newapps.ru/depiction/panorama.html
+Name: Panorama
+Sponsor: NewApps.ru <http://www.newapps.ru>
+
+Package: name.alleon.parallax
+Version: 1.0
+Architecture: iphoneos-arm
+Maintainer: Alleon <andjerk@gmail.com>
+Depends: mobilesubstrate, preferenceloader, firmware (>= 4.0)
+Filename: debs/158979.deb
+Size: 21538
+MD5sum: 2f0c1bbadcffedc25f1f64b9493f367f
+SHA1: cf4ac390c0781b4eb5ccc4dc1b3a898e5dd9b222
+SHA256: d44f1b4a9c0bdfa1416e1b25d01389dc2ae5ef7e05f4063b079255e07ce113ee
+Section: Mod
+Homepage: http://www.newapps.ru/
+Description: Твик, позволяющий устанавливать на iPhone панорамные обои.
+Author: phoenix3200 <phoenix3200.dev@gmail.com>
+Depiction: http://www.newapps.ru/depiction/parallax.html
+Name: Parallax
+Sponsor: http://www.newapps.ru
+
+Package: name.alleon.pdanet
+Version: 4.17
+Architecture: iphoneos-arm
+Maintainer: Alleon <andjerk@gmail.com>
+Filename: debs/158990.deb
+Size: 157336
+MD5sum: 65b15d4347f4645895a27c618dc09515
+SHA1: f15b02dc185d7597ce13e02db60fe7f7582e976e
+SHA256: 33464bcc8229c50908025cd0e4c84fdf8f5200dd6b2fc13eb4a41efb0dde09e6
+Section: App
+Homepage: http://www.newapps.ru/?p=27
+Description: PdaNet - программный маршрутизатор для выхода в Интернет через iPhone.
+Author: June Fabrics Tech <support@junefabrics.com>
+Depiction: http://www.newapps.ru/depiction/pdanet.html
+Name: PdaNet
+Sponsor: NewApps.ru <http://www.newapps.ru>
+
+Package: name.alleon.proswitcher
+Version: 0.7
+Architecture: iphoneos-arm
+Depends: mobilesubstrate, preferenceloader (>= 1.1), libactivator (>= 0.9.1)
+Conflicts: multifl0w
+Filename: debs/158997.deb
+Size: 42534
+MD5sum: 7cd7ce065ffd47f9962871004840436d
+SHA1: efebd0c47f96442c5365b895a69727f8d2781302
+SHA256: fabe1caa13a36f4fc1f458c005275b7f2970a7a6c9188f03d7d7fd9fe3d8e482
+Section: App
+Priority: optional
+Homepage: http://alleon.name/packet/proswitcher/
+Description: ProSwitcher - многозадачность на iPhone. Руссификация: Santtiaga
+Author: rpetrich and chpwn
+Depiction: http://www.newapps.ru/depiction/proswitcher.html
+Name: ProSwitcher
+Sponsor: NewApps.ru <http://www.newapps.ru>
+
+Package: name.alleon.pushfix
+Version: 1.0
+Architecture: iphoneos-arm
+Maintainer: Alleon <andjerk@gmail.com>
+Filename: debs/159006.deb
+Size: 6936
+MD5sum: 1731558001c90961e2bad12e5a2b02d1
+SHA1: 84630ca9c24876b2a195f38817a1a5087c60c10a
+SHA256: df5780e9de078b11693caab7e08af2e1d3681650b0762014ca9d83a91a6e3278
+Section: App
+Homepage: http://alleon.name/packet/pushfix/
+Description: Фикс, позволяющий включить Push Notification после джейла iOS 3.x
+Author: Darks <admin@iphoneil.net>
+Depiction: http://www.newapps.ru/depiction/pushfix.html
+Name: Push Fix
+Sponsor: NewApps.ru <http://www.newapps.ru>
+
+Package: name.alleon.qiickofficesuite
+Version: 1.5
+Architecture: iphoneos-arm
+Essential: no
+Maintainer: alleon <andjerk@gmail.com>
+Installed-Size: 19443
+Depends: name.alleon.lynk
+Recommends: cydia
+Filename: debs/159012.deb
+Size: 8073948
+MD5sum: f27b663cd761b5b475445ef9221a5e11
+SHA1: e17d20c3dba35707e7e01e18edc4416d2fa0637a
+SHA256: 50c3cc83267b5d8fc84e7c60aa8c4420bc1be51e95bcee5e9e5100ffe59ff4d0
+Section: App
+Priority: optional
+Homepage: http://iguides.ru/packet/quickofficesuite/
+Description: Quickoffice Suite для iPhone (v.1.5)
+Depiction: http://www.newapps.ru/depiction/qiickofficesuite.html
+Name: QuickOffice Suite
+Sponsor: NewApps.ru <http://www.newapps.ru>
+
+Package: name.alleon.quicklock
+Version: 0.1.0
+Architecture: iphoneos-arm
+Maintainer: alleon <andjerk@gmail.com>
+Depends: mobilesubstrate
+Filename: debs/159018.deb
+Size: 7872
+MD5sum: 80ca48218a75ac54236ba588de0b5bcb
+SHA1: cb3ba804a755bd7c00910ccb608b52727659ba74
+SHA256: 66d7b380b77bb12c967888b7d661ff1272629d5503c1679dec96726924dd52cb
+Section: Mod
+Priority: optional
+Homepage: http://alleon.name/packet/quicklock/
+Description: Быстрая блокировка экрана одной кнопкой.
+Author: Zotyo <zcsizmadia@gmail.com>
+Depiction: http://www.newapps.ru/depiction/quicklock.html
+Name: QuickLock
+Sponsor: NewApps.ru <http://www.newapps.ru>
+
+Package: name.alleon.rammsteinrings
+Version: 1.0
+Architecture: iphoneos-arm
+Maintainer: alleon <andjerk@gmail.com>
+Filename: debs/159026.deb
+Size: 1427582
+MD5sum: ebd25082756f7477088ba92bd8e4dc6d
+SHA1: c4a414cbbae3cd2a47d9e7ff6db87cb55a0c5159
+SHA256: 5fb515bc59536916d5f76465fbac50383a74670481ba06cd689efe2f27245d27
+Section: Ringtone
+Homepage: http://alleon.name/packet/rammsteinrings
+Description: Коллекция рингтонов Rammstein (альбом Mutter).
+Author: Alleon
+Depiction: http://www.newapps.ru/depiction/rammsteinrings.html
+Name: Rammstein rings
+Sponsor: NewApps.ru <http://www.newapps.ru>
+
+Package: name.alleon.recentdelete4
+Version: 1.4
+Architecture: iphoneos-arm
+Maintainer: Alleon <andjerk@gmail.com>
+Installed-Size: 143
+Depends: mobilesubstrate, preferenceloader, firmware (>= 4.0)
+Filename: debs/159042.deb
+Size: 33078
+MD5sum: 1576df05e5fcee4cc7edcd7135bd5bff
+SHA1: a007ea8d9f1ae5542d2d18743723af56dfa023da
+SHA256: 6a68a3deb20bc9ca2505392307367483452d28d9202b76d31fbd637221b87e81
+Section: Mod
+Homepage: http://www.newapps.ru/?p=211
+Description: Выборочное удаление последних звонков из стандартного журнала MobilePhone.
+Author: MirrorDev <support@mirrordev.com>
+Depiction: http://www.newapps.ru/depiction/recentdelete4.html
+Name: Recent/CallLog Delete (iOS 4.x)
+Sponsor: NewApps.ru <http://www.newapps.ru>
+
+Package: name.alleon.remindmelater
+Version: 1.0.1-7
+Architecture: iphoneos-arm
+Maintainer: Alleon <andjerk@gmail.com>
+Installed-Size: 37
+Depends: mobilesubstrate, preferenceloader, firmware (>= 4.0)
+Filename: debs/159052.deb
+Size: 10058
+MD5sum: 22cd36e2f670812906415151ba71f8af
+SHA1: 2df062c1e1f65d5599460240f04c2bc3b7cdbdb0
+SHA256: 7e0bcf52cb69b173aed15c38652a589cb316afe8930ab209e24f72a156271014
+Section: Mod
+Homepage: http://www.newapps.ru/?p=215
+Description: RemindMeLater - твит, который предоставляет возможность повтора напоминания в Календаре.
+Author: Alex Varju <alex@varju.ca>
+Depiction: http://www.newapps.ru/depiction/remindermelater.html
+Name: RemindMeLater
+Sponsor: NewApps.ru <http://www.newapps.ru>
+
+Package: name.alleon.rename
+Version: 2.0
+Architecture: iphoneos-arm
+Maintainer: alleon <andjerk@gmail.com>
+Depends: com.saurik.iphone.mamu
+Filename: debs/159057.deb
+Size: 42026
+MD5sum: 1ae2c0fed45451046791e0f2c98e95e8
+SHA1: f40cb15991c4dabe322ffda9d5500cfe18874b1b
+SHA256: fe8c18b6b115be197c4472b604a4090790325d5bf5f2a42bc8eec71f72bb2b5d
+Section: Mod
+Homepage: http://alleon.name/packet/rename/
+Description: С помощью Rename можно изменять названия иконок на рабочем столе, а также названия любых программ, установленных из Cydia и AppStore.
+Author: ipodtouchmaster
+Depiction: http://www.newapps.ru/depiction/rename.html
+Name: Rename II
+Sponsor: NewApps.ru <http://www.newapps.ru>
+
+Package: name.alleon.retinapad
+Version: 1.1.2
+Architecture: iphoneos-arm
+Maintainer: Alleon <andjerk@gmail.com>
+Installed-Size: 104
+Depends: firmware (>= 4.2), mobilesubstrate, preferenceloader, applist (>= 1.3), openssl, cy+model.ipad | gsc.ipad | gsc.wildcat, cydia (>= 1.1.1)
+Filename: debs/159066.deb
+Size: 30242
+MD5sum: c33a61ff5538af4506d21cea6a79e77c
+SHA1: 5fd0cbc90068c95724ea6e4be2b0e5c92a5c6448
+SHA256: ae308c642a8fe72f89f1aecfb21a8a6eefb197007a2b4c66a404a3ebca730035
+Section: App
+Homepage: http://www.newapps.ru/?p=975
+Description: RetinaPad - утилита, с помощью которой можно переключить практически все приложения в режим 960x640
+Author: Ryan Petrich
+Depiction: http://www.newapps.ru/depiction/retinapad.html
+Name: RetinaPad
+Sponsor: NewApps.ru <http://www.newapps.ru>
+
+Package: name.alleon.ringtonenewapps
+Version: 1.0
+Architecture: iphoneos-arm
+Maintainer: Alleon <andjerk@gmail.com>
+Filename: debs/159072.deb
+Size: 981666
+MD5sum: 6361bbc21bc4ea6556b492dce9c7ed2e
+SHA1: 5a87dd59bb8e1bdf46e5b06fe1dfcd6099e04b8e
+SHA256: 097942ad274cc21907911388403c55c782e96908c7b4445a259bbf93da775ee3
+Section: Ringtone
+Homepage: http://alleon.name/packet/ringtonenewapps
+Description: Рингтон NewApps.ru
+Author: Alleon
+Depiction: http://www.newapps.ru/depiction/ringtonenewapps.html
+Name: Ringtones by NewApps.ru
+Sponsor: NewApps.ru <http://www.newapps.ru>
+
+Package: name.alleon.ringtonesconst
+Version: 1.0
+Architecture: iphoneos-arm
+Maintainer: alleon <andjerk@gmail.com>
+Filename: debs/159082.deb
+Size: 8762932
+MD5sum: 14f5834d68f72a84cb99dd6c002962c3
+SHA1: 8a84a98f5b2534f0422afc56c93bbc9bc3c86f09
+SHA256: 48e6606cdca3c4e7029657a4905cf310d72a5a562bfd9a873c5661ae601f6ec7
+Section: Ringtone
+Homepage: http://alleon.name/packet/ringtonesconst
+Description: Коллекция рингтонов от Fozzy666
+Author: Fozzy666
+Depiction: http://www.newapps.ru/depiction/ringtonesconst.html
+Name: Ringtones by Fozzy666
+Sponsor: NewApps.ru <http://www.newapps.ru>
+
+Package: name.alleon.ringtonesconst2
+Version: 1.0
+Architecture: iphoneos-arm
+Maintainer: alleon <andjerk@gmail.com>
+Filename: debs/159088.deb
+Size: 9384724
+MD5sum: 6a04718dbc7bfbcba21409aa7a7c280a
+SHA1: 84b3679517bec9e8ca43bd38f94301006b61deda
+SHA256: 3f79b67a379dd4c47e8f90a05cbb82d35307cbeea6c8c54892638c041ff98e87
+Section: Ringtone
+Homepage: http://alleon.name/packet/ringtonesconst2
+Description: 2-я коллекция рингтонов от Fozzy666
+Author: Fozzy666
+Depiction: http://www.newapps.ru/depiction/ringtonesconst2.html
+Name: Ringtones by Fozzy666 - II
+Sponsor: NewApps.ru <http://www.newapps.ru>
+
+Package: name.alleon.ringtonesmekk
+Version: 1.0
+Architecture: iphoneos-arm
+Maintainer: alleon <andjerk@gmail.com>
+Filename: debs/159101.deb
+Size: 538116
+MD5sum: feb8e0f22cd95db2427eb3ed5869024c
+SHA1: 49591f206557439e1ed69e8a4ae357e44e5599bd
+SHA256: 694b28959a21eb6175c2a0040b9eb4e9bd0a860c18d0c4232e2d79e9ee6d0eed
+Section: Ringtone
+Homepage: http://alleon.name/packet/ringtonesmekk/
+Description: Музыкальная тема венгерского м/ф "Мастер Мэкк".
+Author: Alleon
+Depiction: http://www.newapps.ru/depiction/ringtonesmekk.html
+Name: Ringtones Mekk Elek Az Ezermester.
+Sponsor: NewApps.ru <http://www.newapps.ru>
+
+Package: name.alleon.ringtonespackv1
+Version: 1.0
+Architecture: iphoneos-arm
+Maintainer: alleon <andjerk@gmail.com>
+Filename: debs/159107.deb
+Size: 1145022
+MD5sum: edca32d62f5a6552103685a862fead46
+SHA1: e760178d2aefc265489539ff2966ca36eaabd768
+SHA256: 8465ea4679147ff8176afd9766fb1caa1dae2f993749d12dfe7caf17492443f8
+Section: Ringtone
+Homepage: http://alleon.name/packet/ringtonespackv1
+Description: Коллекция рингтонов. Часть 1.
+Author: Alleon
+Depiction: http://www.newapps.ru/depiction/ringtonespackv1.html
+Name: Collection of ringtones
+Sponsor: NewApps.ru <http://www.newapps.ru>
+
+Package: name.alleon.rustimezone3
+Version: 1.1-1
+Architecture: iphoneos-arm
+Maintainer: Alleon <andjerk@gmail.com>
+Installed-Size: 6559
+Pre-Depends: firmware (= 3.1.2) | firmware (= 3.1.3)
+Depends: name.alleon.logorepo
+Filename: debs/159114.deb
+Size: 6454576
+MD5sum: 0ff65e68073a685da4d79dd8f91f4368
+SHA1: 7b5b161ff8398b790c176b260d835d3219ac8f14
+SHA256: dc29f4f1b509c3b5f541a9785c61a218c82cbf89e504cb52bdb098a40c2abe65
+Section: Mod
+Description: Пачт для отмены перехода на зимнее время в России. Только для iOS 3.x.
+Author: Alleon
+Depiction: http://www.newapps.ru/depiction/rustimezone3.html
+Name: Patch Russian Time Zone for iOS 3.x
+Sponsor: NewApps.ru <http://www.newapps.ru>
+
+Package: name.alleon.rustimezone42
+Version: 1.1
+Architecture: iphoneos-arm
+Maintainer: Alleon <andjerk@gmail.com>
+Installed-Size: 6559
+Pre-Depends: firmware (= 4.2.1)
+Depends: name.alleon.logorepo
+Filename: debs/159121.deb
+Size: 6477162
+MD5sum: aeba5f307358afcf2b8e51b280e6c0fa
+SHA1: 218cb72f1bd4be7b140dca487a5c7620e69b935c
+SHA256: 420f6014211d75ec272384f228d88991b6e5c740f7561ad94ae3c7691395ea7d
+Section: Mod
+Description: Пачт для отмены перехода на зимнее время в России. Только для iOS 4.2.1
+Author: Alleon
+Depiction: http://www.newapps.ru/depiction/rustimezone42.html
+Name: Patch Russian Time Zone for iOS 4.2.1
+Sponsor: NewApps.ru <http://www.newapps.ru>
+
+Package: name.alleon.rustimezone433
+Version: 1.2
+Architecture: iphoneos-arm
+Maintainer: alleon <andjerk@gmail.com>
+Installed-Size: 6559
+Pre-Depends: firmware (= 4.3.3)
+Depends: name.alleon.logorepo
+Filename: debs/159127.deb
+Size: 6559024
+MD5sum: 3ccb89f34a6f2f18f9dd753943cfdce6
+SHA1: 7ea5519b4346d4c04231abbd26765c00c4fdc87c
+SHA256: 8d3a371594a598461ea5244efbf5404f76183c4ab3b76515648f97b2775af0ab
+Section: Mod
+Homepage: http://alleon.name/packet/calibri/
+Description: Пачт для отмены перехода на зимнее время в России. Только для iOS 4.3.3.
+Author: Alleon
+Depiction: http://www.newapps.ru/depiction/rustimezone433.html
+Name: Patch Russian Time Zone
+Sponsor: NewApps.ru <http://www.newapps.ru>
+
+Package: name.alleon.safaridownloadplugin
+Version: 2.0
+Architecture: iphoneos-arm
+Maintainer: Alleon <andjerk@gmail.com>
+Installed-Size: 42
+Filename: debs/159134.deb
+Size: 10876
+MD5sum: 4bfe7492aeeeb52817513f41bff7e5e5
+SHA1: 1395558e4793ac138dffc957726f15cec30204b4
+SHA256: 6d969b01291a23915443df6f321e28ac51e7698b448b1eb3a20ff6efd623e4e7
+Section: App
+Homepage: http://alleon.name/packet/safaridownloadplugin/
+Description: Удобный плагин, который добавляет магическую кнопку "Download" в Сафари.
+Author: Jonathan Misurda <jonmisurda@gmail.com>
+Depiction: http://www.newapps.ru/depiction/safaridownloadplugin.html
+Name: Safari Download Plug-In
+Sponsor: NewApps.ru <http://www.newapps.ru>
+
+Package: name.alleon.safarifix
+Version: 1.1
+Architecture: iphoneos-arm
+Maintainer: Alleon <andjerk@gmail.com>
+Pre-Depends: firmware (>= 4.1)
+Depends: name.alleon.logorepo
+Filename: debs/159142.deb
+Size: 571282
+MD5sum: d12c3a076300593cb4bc0e48c30bd4de
+SHA1: 6c09bb8c7dc6e12ba7bf743006e56fb58171bc4e
+SHA256: 472ce17621adc0b9e632b0b6b4c07825ec1841c1317a95f0a3576312fd96f9c2
+Section: App
+Homepage: http://alleon.name/packet/safarifix/
+Description: SafariFix - исправляет проблему при запуске Mobile Safari на iPhone 3GS iOS 4.1 (custom)
+Author: Criminal90
+Depiction: http://www.newapps.ru/depiction/safarifix.html
+Name: SafariFix
+Sponsor: NewApps.ru <http://www.newapps.ru>
+
+Package: name.alleon.sbrotator
+Version: 5.0-31-1
+Architecture: iphoneos-arm
+Maintainer: Alleon <andjerk@gmail.com>
+Installed-Size: 300
+Depends: mobilesubstrate, preferenceloader
+Conflicts: com.modmyi.multitaskingtime, org.thebigboss.appswitcherrotator, com.xsellize.appswitcherrotator, net.limneos.sbrotator, net.limneos.lsrotator
+Filename: debs/159151.deb
+Size: 203416
+MD5sum: 4bcad01d0a6a6d33d38caa487f35b061
+SHA1: 7a5672981c2a7839151798ae9795629308552df5
+SHA256: cf2109693a3fb12d72082e6e3e2863e4a4749957bdc7da01f6a014cfb285df69
+Section: Mod
+Homepage: http://alleon.name/packet/sbrotator
+Description: SBRotator - теперь иконки на рабочем столе в ландшафтном режиме.
+Author: Elias Limneos <iphone@limneos.net>
+Depiction: http://www.newapps.ru/depiction/sbrotator.html
+Icon: file:///Library/PreferenceBundles/iRotatorPrefs.bundle/SBRotator@2x.png
+Name: SBRotator 5
+Sponsor: NewApps.ru <http://www.newapps.ru>
+
+Package: name.alleon.sbrotator4
+Version: 4.099
+Architecture: iphoneos-arm
+Maintainer: Alleon <andjerk@gmail.com>
+Depends: mobilesubstrate, preferenceloader, libactivator, firmware ( >= 4.1 )
+Conflicts: com.chpwn.infinidock, com.chpwn.infiniboard, com.chpwn.infinifolders, com.saurik.iphone.fid, net.limneos.sbrotator, net.r-ch.fcsb, com.modmyi.multitaskingtime, com.xsellize.appswitcherrotator, org.thebigboss.appswitcherrotator
+Filename: debs/159163.deb
+Size: 94534
+MD5sum: 31166817a59edd70acdabe7b69d1a1dd
+SHA1: 0e27484876aed4a570c1f041da49b101c8373afd
+SHA256: 6f50e7ea4d737cbf19312e3ee44fd2f5cb40c66b09725cf3c51ebabb4589cf52
+Section: Mod
+Homepage: http://alleon.name/packet/sbrotator
+Description: SBRotator - теперь иконки на рабочем столе в ландшафтном режиме.
+Author: Elias Limneos <iphone@limneos.net>
+Depiction: http://www.newapps.ru/depiction/sbrotator4.html
+Name: SBRotator4
+Sponsor: NewApps.ru <http://www.newapps.ru>
+
+Package: name.alleon.scrollingboard
+Version: 1.14
+Architecture: iphoneos-arm
+Maintainer: Alleon <andjerk@gmail.com>
+Installed-Size: 128
+Depends: firmware (>= 4.0), mobilesubstrate (>= 0.9.3367-1), preferenceloader
+Conflicts: com.chpwn.infinidock, com.chpwn.infinifolders, com.saurik.iphone.fid, net.limneos.sbrotator (<= 2.1.5), org.thebigboss.jcorbett.multimusicinfo, com.phoenix.moreicons
+Filename: debs/159175.deb
+Size: 40756
+MD5sum: 985a91125e65418c5fcbe1c7226a3db1
+SHA1: 1abcfa0d444355efea27956c3514acfe62b2f7c2
+SHA256: 80bb96565af9d1a2ffab5048946965fbdc7a0ef7c6cdc829fb1f1a334ed11996
+Section: Mod
+Homepage: http://alleon.name/packet/scrollingboard
+Description: Твик для iPod, iPhone и iPad, который позволит перелистывать неограниченное количество иконок и папок в вашем доке, а также другие эффекты.
+Author: Elias Limneos <iphone@limneos.net>
+Depiction: http://www.newapps.ru/depiction/scrollingboard.html
+Icon: file:///Library/PreferenceLoader/Preferences/ScrollingBoard@2x.png
+Name: ScrollingBoard
+Sponsor: NewApps.ru <http://www.newapps.ru>
+
+Package: name.alleon.showcover
+Version: 1.0.0
+Architecture: iphoneos-arm
+Essential: no
+Maintainer: Alleon <andjerk@gmail.com>
+Installed-Size: 2867
+Pre-Depends: winterboard, mobilesubstrate
+Filename: debs/159185.deb
+Size: 1489452
+MD5sum: 495d7090d593beab3d42d106fa5b7c78
+SHA1: b2e6e040ff6f03e2c6c0620998b2c4f0781180eb
+SHA256: 26c899cfdb2f15102486a048283706b73067dbda21a4d474cd413eb8f97eed02
+Section: Mod
+Priority: optional
+Homepage: http://alleon.name/packet/showcover/
+Description: Мод, отображающий обложку композиции на локскрине.
+Author: Gi-lo
+Depiction: http://www.newapps.ru/depiction/showcover.html
+Name: ShowCover
+Sponsor: NewApps.ru <http://www.newapps.ru>
+
+Package: name.alleon.smshelper
+Version: 0.3-2
+Architecture: iphoneos-arm
+Maintainer: alleon <andjerk@gmail.com>
+Installed-Size: 40
+Pre-Depends: firmware (>= 3.0)
+Depends: mobilesubstrate, preferenceloader
+Filename: debs/159193.deb
+Size: 29740
+MD5sum: c38ffda28f62d102bba8aad23850435f
+SHA1: 972682eb4be3357ed32450dc29efa430d3337d32
+SHA256: 2b6d31d353911b778aa289977aad5e44900220852058a824d0218f53298ffd2e
+Section: Mod
+Homepage: http://alleon.name/packet/smshelper/
+Description: Счётчик символов при наборе текста в SMS/MMS
+Author: Ryan Petrich & Open Hebrew <openhebrew@gmail.com>
+Depiction: http://www.newapps.ru/depiction/smshelper.html
+Name: SMS Helper
+Sponsor: NewApps.ru <http://www.newapps.ru>
+
+Package: name.alleon.snaptap
+Version: 0.1
+Architecture: iphoneos-arm
+Maintainer: Alleon <andjerk@gmail.com>
+Pre-Depends: firmware (>= 3.0)
+Depends: mobilesubstrate
+Filename: debs/159202.deb
+Size: 4510
+MD5sum: c591e3e5cc58037a27431db235bd642f
+SHA1: 257529b209754639a1900cbda1f4d2a92d75fed5
+SHA256: 7dda22ffda7016051a9c6a710337fdb47a7f5f0e746da62a61f357d2cf8312a2
+Section: App
+Homepage: http://alleon.name/packet/snaptap/
+Description: SnapTap - фотографируем на iPhone с использованием регулятора громкости.
+Author: Tom Zickel <openhebrew@gmail.com>
+Depiction: http://www.newapps.ru/depiction/snaptap.html
+Name: SnapTap
+Sponsor: NewApps.ru <http://www.newapps.ru>
+
+Package: name.alleon.spire
+Version: 1.0.1-1
+Architecture: iphoneos-arm
+Maintainer: Alleon <andjerk@gmail.com>
+Installed-Size: 1490
+Pre-Depends: firmware (>= 5.0), firmware (<< 5.1)
+Depends: mobilesubstrate, preferenceloader
+Conflicts: gsc.ipad, semitether, com.iphonerepocenter.enablemtgesturestheme, com.brbortscheller.homewallpaperkiller, com.brbortscheller.speedbooster, com.iphonerepocenter.disablemultitasking4xtheme, com.modmyi.ipadvoicecontrolenabler, com.modmyi.multitaskingdisabler, com.modmyi.windows7bluepad3as, com.modmyi.windows7bluepadas
+Filename: debs/159209.deb
+Size: 734518
+MD5sum: 86ed90c49687ba47f8241547d0a783fa
+SHA1: 63ca9e75e5820b2003da36afd6308f96255a7d41
+SHA256: 35af79bf8b52c2888d4a0cc996c7c9e9a5773aa1e965ee16d7604284017a817f
+Section: App
+Description: Spire - легальный порт Siri для iPad, iPhone 4, iPod touch и iPhone 3GS с установленной iOS 5.0/5.0.1. Добавлен AnyAccent.
+Author: chpwn <support@chpwn.com>
+Depiction: http://www.newapps.ru/depiction/spire.html
+Icon: file:///Library/PreferenceBundles/SpirePreferences.bundle/SpirePreferences@2x.png
+Name: Spire
+Sponsor: NewApps.ru <http://www.newapps.ru>
+
+Package: name.alleon.spire511
+Version: 1.0b2
+Architecture: iphoneos-arm
+Maintainer: Alleon <andjerk@gmail.com>
+Pre-Depends: firmware (>= 5.1.1), firmware (<< 5.1.2)
+Depends: mobilesubstrate, preferenceloader
+Conflicts: gsc.ipad, semitether, com.iphonerepocenter.enablemtgesturestheme, com.brbortscheller.homewallpaperkiller, com.brbortscheller.speedbooster, com.iphonerepocenter.disablemultitasking4xtheme, com.modmyi.ipadvoicecontrolenabler, com.modmyi.multitaskingdisabler, com.modmyi.windows7bluepad3as, com.modmyi.windows7bluepadas
+Filename: debs/159220.deb
+Size: 99593458
+MD5sum: de307c5c93c0cda17d4c1835215098ab
+SHA1: c24e98d27946c638fa9c8f52cebdffeb5fc6a50e
+SHA256: db128d931ef65408cdaa6ea62d5d8679a85c7c7d5fd2d6f4d6ffbbbe264c9102
+Section: App
+Description: Spire - легальный порт Siri для iPad, iPhone 4, iPod touch и iPhone 3GS с установленной iOS 5.1.1.
+Author: maximize
+Depiction: http://www.newapps.ru/depiction/spire511.html
+Name: Spire 5.1.1
+Sponsor: NewApps.ru <http://www.newapps.ru>
+
+Package: name.alleon.spirit2pwn
+Version: 1.0
+Architecture: iphoneos-arm
+Maintainer: Alleon <andjerk@gmail.com>
+Depends: name.alleon.logorepo
+Filename: debs/159228.deb
+Size: 646684
+MD5sum: e430299ef8b6dd19e7e387b1b03f7049
+SHA1: fe58c47f5f95178bb723a252e1e0b7adc706ff47
+SHA256: 3e04f5fdaab1430fcc6a435814db5668fb9312f5d8bbc9cb0af69fab387b8744
+Section: Mod
+Priority: standard
+Homepage: http://www.newapps.ru/?p=1127
+Description: Spirit2Pwn - патч для установки модифицированной прошивки, после джейлбрейка Spirit.
+Author: Criminal90 <repo@woowiz.net>
+Depiction: http://www.newapps.ru/depiction/spirit2pwn.html
+Name: Spirit2Pwn
+Sponsor: NewApps.ru <http://www.newapps.ru>
+
+Package: name.alleon.springtomize2
+Version: 1.0-3
+Architecture: iphoneos-arm
+Maintainer: Alleon <andjerk@gmail.com>
+Pre-Depends: firmware (>= 5.0)
+Depends: mobilesubstrate, preferenceloader
+Conflicts: com.filippobiga.springtomize2, com.filippobiga.springtomize, com.sinfuliphone.springtomize
+Replaces: com.filippobiga.springtomize2
+Filename: debs/159235.deb
+Size: 251950
+MD5sum: 2e28b8451f04dcf026baa7f84822982b
+SHA1: 47304f9f517e4c44c1d9d26e87655a18d1c4f3db
+SHA256: dc3ea72d11ae5e3f735952697befeb569d873bf161e9bbcb501385c1ea33c221
+Section: App
+Description: Уникальное приложение, которое объединяет в себе функции нескольких десятков твиков, позволяя включать или выключать любой из них одним тапом.
+Depiction: http://www.newapps.ru/depiction/springtomize2.html
+Icon: file:///Applications/springtomizeapp.app/Icon.png
+Name: Springtomize 2
+Sponsor: NewApps.ru <http://www.newapps.ru>
+
+Package: name.alleon.supremepref
+Version: 1.0
+Architecture: iphoneos-arm
+Essential: no
+Maintainer: Alleon <andjerk@gmail.com>
+Pre-Depends: winterboard
+Filename: debs/159245.deb
+Size: 342700
+MD5sum: f3c1a601c957e6a51de14393dce8a016
+SHA1: 7e4c2c762b44c413b5b5fa7e506c71b958b094d2
+SHA256: 7d2f5de6983750b3a45b7d9388eb31e243f42ae4b3b26e46fe3ac97f2774f833
+Section: App
+Priority: optional
+Homepage: http://alleon.name/packet/supremepref/
+Description: Приложение которое расширяет стандартные настройки iPod Touch/iPhone.
+Author: перевод Aj@X
+Depiction: http://www.newapps.ru/depiction/supremepref.html
+Name: Supreme Preferences
+Sponsor: NewApps.ru <http://www.newapps.ru>
+
+Package: name.alleon.swipedock
+Version: 1.0
+Architecture: iphoneos-arm
+Maintainer: Alleon <andjerk@gmail.com>
+Installed-Size: 75
+Depends: firmware (>= 4.0), mobilesubstrate, preferenceloader, libactivator
+Filename: debs/159251.deb
+Size: 27904
+MD5sum: e50ea69e958882db6a377d8a7574a48b
+SHA1: 5a9b180a41c64f7e2a70b69e5982a768d7c9c1e6
+SHA256: f47809ba928aa75cf6ad907ce366d70ce40448a034208076c8511d43814b5d56
+Section: Mod
+Description: SwipeDock — твик, скрывающий нижний док с иконками.
+Author: Cykey <cykey@live.com>
+Depiction: http://www.newapps.ru/depiction/swipedock.html
+Icon: file:///Library/PreferenceBundles/swipedocksettings.bundle/swipedocksettings@2x.png
+Name: SwipeDock
+Sponsor: NewApps.ru <http://www.newapps.ru>
+
+Package: name.alleon.switchermod
+Version: 0.1
+Architecture: iphoneos-arm
+Maintainer: Alleon <andjerk@gmail.com>
+Installed-Size: 44
+Depends: firmware (>= 4.0), mobilesubstrate, preferenceloader (>= 2.0), libactivator
+Filename: debs/159262.deb
+Size: 20176
+MD5sum: 86ee654d3c7ae737cd41a6a21fe5ff8e
+SHA1: 0246019a959696d95bef2d3fc2bfa7d2a17a0035
+SHA256: 7f993947065268edeaab85aa4df04166f93f69ae848d4f463807162a626892fd
+Section: Mod
+Priority: optional
+Homepage: http://alleon.name/packet/switchermod/
+Description: Switchermod - твик, который добавляет новые возможности для быстрого переключения приложений в iOS 4
+Author: Optimo and rpetrich <switchermod@forios.com>
+Depiction: http://www.newapps.ru/depiction/switchermod.html
+Name: SwitcherMod
+Sponsor: NewApps.ru <http://www.newapps.ru>
+
+Package: name.alleon.tetherme
+Version: 2.2-30
+Architecture: iphoneos-arm
+Maintainer: Alleon <andjerk@gmail.com>
+Depends: mobilesubstrate (>= 0.9.3367+6), firmware (>= 3.0), firmware (<< 3.2) | firmware (>= 4.0), name.alleon.tethermeapnediting (>= 1.9), name.alleon.tethermepreferences (>= 1.9)
+Filename: debs/159271.deb
+Size: 15966
+MD5sum: 38bd9696f09e745b650d1483c5af628c
+SHA1: 8eda750613de7f7d4f739e8dc2f714bee8f2dd49
+SHA256: b55f8bdf5d47daf6ccabbf4eb406aff44fa6a57c6f4daea62d47bbbc7aeb4cd2
+Section: Mod
+Description: TetherMe - разблакировка функции «Режим модема».
+Author: cirdan & sbingner <support@tetherme.net>
+Depiction: http://www.newapps.ru/depiction/tetherme.html
+Name: TetherMe
+Sponsor: NewApps <http://www.newapps.ru>
+
+Package: name.alleon.tethermeapnediting
+Version: 2.0-1
+Architecture: iphoneos-arm
+Maintainer: Alleon <andjerk@gmail.com>
+Depends: mobilesubstrate (>= 0.9.3209-1), firmware (>= 3.0), name.alleon.tetherme (>= 1.9)
+Filename: debs/159279.deb
+Size: 3452
+MD5sum: a186e66ed5eaa90a466e0e9c0192a78e
+SHA1: 617dca4dacd141f083b4519b8a71bf94e19641b7
+SHA256: bec5166e55f2451497996250f1bdf7c344dd5437cec1f0d6ac37d00f920afe86
+Section: Mod
+Description: Редактирования настроек APN для TetherMe.
+Depiction: http://www.newapps.ru/depiction/tethermeapnediting.html
+Name: TetherMe APN Editing
+Sponsor: NewApps <http://www.newapps.ru>
+
+Package: name.alleon.tethermepreferences
+Version: 2.1-1
+Architecture: iphoneos-arm
+Maintainer: Alleon <andjerk@gmail.com>
+Depends: preferenceloader, name.alleon.tetherme (>= 2.1)
+Filename: debs/159288.deb
+Size: 7984
+MD5sum: 1d7cbfb6987acdf56810fd4f70acb3e9
+SHA1: fb8b9422719a7f1b209ea93027e8ef7d9e612939
+SHA256: 5133481cb28a63561f72eea359e4de47ed161cd7ec4728fd477d0b0fe4a93d3b
+Section: Mod
+Description: Настройки для TetherMe.
+Depiction: http://www.newapps.ru/depiction/tethermepreferences.html
+Name: TetherMe Preferences
+Sponsor: NewApps <http://www.newapps.ru>
+
+Package: name.alleon.torrentplugin
+Version: 0.45.alfa
+Architecture: iphoneos-arm
+Maintainer: Alleon <andjerk@gmail.com>
+Depends: mobilesubstrate
+Filename: debs/159298.deb
+Size: 923010
+MD5sum: 01d985443933f305af48cfe6257f8486
+SHA1: 963cf4e8414b4bc6942e5555915dd74684bc7dd7
+SHA256: f4e7bc031b6734c8ffb6cb2bfcdb7aa2f0b4e4146750b2039d2f6b87fe13eb86
+Section: App
+Homepage: http://alleon.name/packet/torrentplugin
+Description: Плагин, который позволяет скачать torrent-файлы прямо из браузера.
+Author: Anton Ermak <anton@ermak.us>
+Depiction: http://www.newapps.ru/depiction/torrentplugin.html
+Name: Torrent Downloader Safari Plugin
+Sponsor: NewApps.ru <http://www.newapps.ru>
+
+Package: name.alleon.transparency
+Version: 1.4
+Architecture: iphoneos-arm
+Maintainer: Alleon <andjerk@gmail.com>
+Pre-Depends: firmware (>= 4.0)
+Filename: debs/159304.deb
+Size: 1298
+MD5sum: 1b947c197c5569ae653bc6f684433395
+SHA1: 2f20b9d2165cc9009ffe8c2d1138f31a4ba20dcd
+SHA256: 0f86181bbef1fce6c3c0e57805515ae41b3f4515d4bd4ebef91e423cad921dc4
+Section: Mod
+Priority: optional
+Homepage: http://alleon.name/packet/transparency
+Description: Прозрачность без Winterboard
+Author: Typucm
+Depiction: http://www.newapps.ru/depiction/transparency.html
+Name: Transparency
+Sponsor: NewApps.ru <http://www.newapps.ru>
+
+Package: name.alleon.tvtubesleep
+Version: 1.0.1
+Architecture: iphoneos-arm
+Maintainer: Alleon <andjerk@gmail.com>
+Installed-Size: 22
+Depends: mobilesubstrate, firmware (>= 4.0)
+Filename: debs/159310.deb
+Size: 9598
+MD5sum: b5965c8fcb18a9c91bdbcb0cd6bf12c7
+SHA1: 79737bcb8c7907077e8e23d5f7962c98d8d91568
+SHA256: ff697473472d2d74dac9f71f59acc2732ffe31f3af52647d26ce810f0f193591
+Section: Mod
+Homepage: http://alleon.name/packet/tvtubesleep
+Description: Ретро-включатель телевизора.
+Author: Support <indiekiduk@gmail.com>
+Depiction: http://www.newapps.ru/depiction/tvtubesleep.html
+Icon: file:///System/Library/PreferenceBundles/PluggedInSettings.bundle/icon@2x.png
+Name: TV Tube Sleep
+Sponsor: NewApps <http://www.newapps.ru>
+
+Package: name.alleon.ucweb
+Version: 7.0.1.43
+Architecture: iphoneos-arm
+Maintainer: Alleon <andjerk@gmail.com>
+Depends: mobilesubstrate
+Filename: debs/159320.deb
+Size: 1908276
+MD5sum: 7fdc99b78f8e0c341a9d3e8c2ff4a905
+SHA1: 65e99574ed50ca3b091c5d2f7ba0b429f2ffd105
+SHA256: 3578e369cf3762ce7f1f3dce18d82de644fbb46328f11e8a671c77305138327d
+Section: App
+Priority: optional
+Homepage: http://www.newapps.ru/?p=829
+Description: UCWEB - браузер для мобильных телефонов, разработанный компанией UCWEB Technology Ltd
+Author: UCWEB <support@ucweb.com>
+Depiction: http://www.newapps.ru/depiction/ucweb.html
+Name: UC Browser
+Sponsor: NewApps.ru <http://www.newapps.ru>
+
+Package: name.alleon.udidfaker
+Version: 2.3-3
+Architecture: iphoneos-arm
+Maintainer: Alleon <andjerk@gmail.com>
+Depends: mobilesubstrate
+Conflicts: com.sull.UDIDFaker
+Filename: debs/159332.deb
+Size: 82136
+MD5sum: 895586b293c10bfe88d7a661b1093ac2
+SHA1: a7d29433b6961b23b34c10378add1e3b7e559c2e
+SHA256: 0f149dfb6e44ff043b28f275520d0a3d0d5e2f04af093b272b5cfd12f80b919c
+Section: App
+Description: Замена UDID на приложениях.
+Author: eni9889 <admin@i4iphones.info>
+Depiction: http://www.newapps.ru/depiction/udidfaker.html
+Icon: http://i4iphones.info/unlim.png
+Name: UDIDFaker
+Sponsor: NewApps.ru <http://www.newapps.ru>
+
+Package: name.alleon.ultrasn0w
+Version: 1.2.5
+Architecture: iphoneos-arm
+Maintainer: Alleon <andjerk@gmail.com>
+Depends: firmware (>= 3.0), mobilesubstrate (>= 0.9.3209-1), firmware (<< 5.0) | mobilesubstrate (>= 0.9.3900)
+Conflicts: blacksn0w, yellowsn0w, gsc.wildcat
+Filename: debs/159340.deb
+Size: 14324
+MD5sum: 148a8a1df0094206c183fae755801187
+SHA1: f640765f2b7ac277ba845c35df739f1d672777b5
+SHA256: 4560f172601813186f93b6333842c6f8f951b01488042067a8027b715db92f13
+Section: App
+Homepage: http://alleon.name/packet/ultrasn0w
+Description: Софтовый анлок модема для iPhone 3G/3GS/4. Работает с iPhone 4 baseband 01.59.00 и iPhone 3G/3GS basebands 04.26.08, 05.11.07, 05.12.01, 05.13.04 и 06.15.00
+Author: Dev Team <blog@iphone-dev.org>
+Depiction: http://www.newapps.ru/depiction/ultrasn0w.html
+Name: ultrasn0w
+Sponsor: NewApps.ru <http://www.newapps.ru>
+
+Package: name.alleon.ultrasnowcn
+Version: 1.6-bx
+Architecture: iphoneos-arm
+Maintainer: Alleon <andjerk@gmail.com>
+Depends: preferenceloader (>=2.0),mobilesubstrate (>= 0.9.3209-1),firmware (>= 4.0)
+Filename: debs/159354.deb
+Size: 113856
+MD5sum: 6bba4477e30178bd3b754046ad01e5c4
+SHA1: f9acbe585608cf0c4cb362d220e9f4457026efcc
+SHA256: c7139a5142c353c12f7328276a942052c16d6d87fe17bd1c5ec5814ce9e6f45d
+Section: App
+Priority: essential
+Description: UltraSnowCN превращает любую карту Gevey в Gevey Ultra. Теперь можно забыть о дозвоне на номер 112 - всё делается автоматически.
+Author: songbosi <songbosi@gmail.com>
+Depiction: http://www.newapps.ru/depiction/ultrasnowcn.html
+Name: UltraSnowCN 1.6bx
+Sponsor: NewApps.ru <http://www.newapps.ru>
+
+Package: name.alleon.uniscribe
+Version: 1.0.1
+Architecture: iphoneos-arm
+Maintainer: BigBoss <andjerk@gmail.com>
+Installed-Size: 568
+Depends: mobilesubstrate, firmware(>= 3.2)
+Filename: debs/159364.deb
+Size: 515504
+MD5sum: e98a3f1e9752709c29c6642ee6cdc822
+SHA1: 5e22ee11a04017c64987da0faf5213050b9eef73
+SHA256: ce5b37026287ca5f06b719031a797838367af53b2e980b11a93f2f12c395554c
+Section: Mod
+Homepage: http://alleon.name/packet/uniscribe
+Description: UniScribe – позволяет делать заметки не выходя из приложения.
+Author: Velocity Apps <velocityapps@gmail.com>
+Depiction: http://www.newapps.ru/depiction/uniscribe.html
+Name: UniScribe
+Sponsor: NewApps.ru <http://www.newapps.ru>
+
+Package: name.alleon.updateskiller
+Version: 1.0.2
+Architecture: iphoneos-arm
+Maintainer: Alleon <andjerk@gmail.com>
+Installed-Size: 16
+Depends: mobilesubstrate, firmware (>= 5.0)
+Conflicts: com.w00tylab.nootabadge, com.ragingninja.otabegone
+Replaces: com.w00tylab.nootabadge, com.ragingninja.otabegone
+Filename: debs/159372.deb
+Size: 4642
+MD5sum: 6ca3865589d8c8faee624d4e43f48e41
+SHA1: 85ea8a9c3317cf77441e5a4f2504531451b9be9a
+SHA256: c265eb7487f7b74aa2cb517c8f09e7695ed9328f67b9877d22bb99fb40aa594f
+Section: Mod
+Description: Отключение Обновления ПО от случайной установки.
+Author: Lunatik <lunatik@crazy.net>
+Depiction: http://www.newapps.ru/depiction/updatekiller.html
+Name: Software Update Killer
+Sponsor: NewApps <http://www.newapps.ru>
+
+Package: name.alleon.vibrus
+Version: 1.1
+Architecture: iphoneos-arm
+Maintainer: Alleon <andjerk@gmail.com>
+Installed-Size: 101
+Filename: debs/159381.deb
+Size: 99466
+MD5sum: 5fd0c7e10fe44742658f74c8cddc9646
+SHA1: 69a8346e915b8b3d4b49e252ff21b6430030fa44
+SHA256: dd4d1a3057961d5daa7e1b7c20e138f89dc1d2b6326f77d2586fe62f8f491379
+Section: App
+Homepage: http://alleon.name/packet/vibrus/
+Description: Режим вибрации клавиатуры и клавиш.
+Author: Francis and Zataang <zataang.om@gmail.com>
+Depiction: http://www.newapps.ru/depiction/vibrus.html
+Icon: file:///Applications/Vibrus.app/Icon.png
+Name: Vibrus
+Sponsor: NewApps.ru <http://www.newapps.ru>
+
+Package: name.alleon.voiceactivator
+Version: 1.1.1-1
+Architecture: iphoneos-arm
+Maintainer: Alleon <andjerk@gmail.com>
+Installed-Size: 112
+Pre-Depends: firmware (>= 4.0)
+Depends: mobilesubstrate, gsc.armv7, libactivator (>= 1.5), preferenceloader, name.alleon.logorepo
+Filename: debs/159389.deb
+Size: 32190
+MD5sum: e5a93318bcf58d666308c38887c70be4
+SHA1: abbb98c1b0dc75612191c8aee1c32ced05a3f688
+SHA256: 93ae6cf3f86c63b4e944440a95db1cb8ab4a51522b9dfdde451b190b999cd600
+Section: App
+Description: VoiceActivator - расширенное голосовое управление.
+Author: chpwn <voiceactivator@chpwn.com>
+Depiction: http://www.newapps.ru/depiction/voiceactivator.html
+Icon: file:///Library/PreferenceBundles/VAPreferences.bundle/VoiceActivator@2x.png
+Name: VoiceActivator
+Sponsor: NewApps.ru <http://www.newapps.ru>
+
+Package: name.alleon.voicecontrolipad
+Version: 1.0
+Architecture: iphoneos-arm
+Maintainer: alleon <andjerk@gmail.com>
+Pre-Depends: firmware (>= 3.2)
+Depends: name.alleon.logorepo
+Filename: debs/159399.deb
+Size: 1820
+MD5sum: 4cdcdf89a1756d4a9897169eb3703c95
+SHA1: 9f606268f08a601e5c20a1d7411abe4d14f77b70
+SHA256: 55af69fd57a3d73715ec40c25f2a1ba5b978d3754eeb29de96397cdf47c7bddc
+Section: App
+Homepage: http://alleon.name/packet/voicecontrolipad/
+Description: Голосовое управление в iPad
+Author: noname
+Depiction: http://www.newapps.ru/depiction/voicecontrolipad.html
+Name: Voice Control for iPad
+Sponsor: NewApps.ru <http://www.newapps.ru>
+
+Package: name.alleon.wifiblacknwhite
+Version: 1.0
+Architecture: iphoneos-arm
+Maintainer: alleon <andjerk@gmail..com>
+Depends: winterboard
+Filename: debs/159406.deb
+Size: 7906
+MD5sum: 12055cb85c80874687ec0a216129a2ed
+SHA1: 662556f05c32c8e3fc4c4c5223d22071ce917e28
+SHA256: db8dcb4a8341052e5dd07fcac47f932e31fed6c66486c06fab3699f9263aca9c
+Section: App
+Homepage: http://alleon.name/packet/wifiblacknwhite/
+Description: Новые иконки Wi-Fi.
+Author: holynitro2009 <holynitro2005@yahoo.com>
+Depiction: http://www.newapps.ru/depiction/wifiblacknwhite.html
+Name: WiFi Black n White
+Sponsor: NewApps.ru <http://www.newapps.ru>
+
+Package: name.alleon.wifisync
+Version: 1.0
+Architecture: iphoneos-arm
+Maintainer: Alleon <andjerk@gmail.com>
+Installed-Size: 1124
+Filename: debs/159417.deb
+Size: 25134
+MD5sum: 9a40116ed7b73cea18641c4b4a921727
+SHA1: c012060bfdfa9a0eb7073ae95a957e58843f4512
+SHA256: ff843055a3988e6f8ac417351a9ed68eb8323425cacce97a851bd8a0b2e8b888
+Section: App
+Homepage: http://www.newapps.ru/?p=384
+Description: Wi-Fi Sync - синхронизацию iPhone, iPod Touch по Wi-Fi! Программа работает только на Mac OS 10.5 и 10.6.
+Author: Greg Hughes <support@getwifisync.com>
+Depiction: http://www.newapps.ru/depiction/wifisync.html
+Name: Wi-Fi Sync
+Sponsor: NewApps.ru <http://www.newapps.ru>
+
+Package: name.alleon.wpcollection1
+Version: 1.0
+Architecture: iphoneos-arm
+Maintainer: Alleon <andjerk@gmail.com>
+Filename: debs/159427.deb
+Size: 3013756
+MD5sum: 722abb78472c6128a51eb4cff0a4e13b
+SHA1: f825ace1b40aff5ce096ed2233cf042cce2c05cf
+SHA256: 89071c7e6570de83d9c3abb8b1e68feada3195fafaeb1f4988ee8aca7262579a
+Section: Theme
+Homepage: http://alleon.name/packet/wpcollection1/
+Description: Коллекция из 26-ти картинок.
+Author: Mr.Modesty
+Depiction: http://www.newapps.ru/depiction/wpcollection1.html
+Name: WP Collection 1
+Sponsor: NewApps.ru <http://www.newapps.ru>
+
+Package: name.alleon.wpcollection2
+Version: 1.0
+Architecture: iphoneos-arm
+Maintainer: Alleon <andjerk@gmail.com>
+Filename: debs/159441.deb
+Size: 1379022
+MD5sum: 7e91afc0fc328f95c7162ad93825d4f0
+SHA1: a159160d1c10505df8d328d22c413fac126c4c21
+SHA256: 3e134ac3d01611dbaea1411851f94075e228ae73fc6c0270a56165dd38f89775
+Section: Theme
+Homepage: http://alleon.name/packet/wpcollection2/
+Description: Коллекция картинок c логотипом Apple.
+Author: Alleon
+Depiction: http://www.newapps.ru/depiction/wpcollection2.html
+Name: WP Collection 2
+Sponsor: NewApps.ru <http://www.newapps.ru>
+
+Package: name.alleon.wpcollection3
+Version: 1.0
+Architecture: iphoneos-arm
+Maintainer: Alleon <andjerk@gmail.com>
+Filename: debs/159451.deb
+Size: 3018392
+MD5sum: 03e13aac48bc3d60b689963a16a243fc
+SHA1: 236e82c0e7251932742d193b1d48b2c113f34ff6
+SHA256: b187f51377ffc5011bc5ba6cca8947f78612547d6aa272463a968aa452073865
+Section: Theme
+Homepage: http://alleon.name/packet/wpcollection3/
+Description: Коллекция аниме-картинок.
+Author: Alleon
+Depiction: http://www.newapps.ru/depiction/wpcollection3.html
+Name: WP Collection 3
+Sponsor: NewApps.ru <http://www.newapps.ru>
+
+Package: name.alleon.wpcollection4
+Version: 1.0
+Architecture: iphoneos-arm
+Maintainer: Alleon <andjerk@gmail.com>
+Filename: debs/159463.deb
+Size: 4035602
+MD5sum: b98da2b3c8bf0da13111486192f6d106
+SHA1: 527bf2b3262ade7d2a57f0932eae67298db9e44b
+SHA256: 9bd2aee55db15ed0085bb299e6c9fba1297ce81f6fb9e6c3be05feb6b8e43c97
+Section: Theme
+Homepage: http://alleon.name/packet/wpcollection4/
+Description: Коллекция симпотичных обов.
+Author: MYST
+Depiction: http://www.newapps.ru/depiction/wpcollection4.html
+Name: WP Collection 4
+Sponsor: NewApps.ru <http://www.newapps.ru>
+
+Package: name.alleon.wpipad1
+Version: 1.0
+Architecture: iphoneos-arm
+Maintainer: Alleon <andjerk@gmail.com>
+Filename: debs/159473.deb
+Size: 11299520
+MD5sum: d20f43c0b212c2f08e0d89066623ea26
+SHA1: 21438b40724f0cd5fc9d2412662e9b3a931f3ad5
+SHA256: 0ab484fd195cdbda4ed537ea1fcf514ed5505ca4768c856318e592b598157c80
+Section: Theme
+Homepage: http://www.newapps.ru/?p=239
+Description: Коллекция абстрактных обоев для iPad.
+Author: Alleon
+Depiction: http://www.newapps.ru/depiction/wpipad1.html
+Name: WP Collection 1 for iPad
+Sponsor: NewApps.ru <http://www.newapps.ru>
+
+Package: name.alleon.yourtube2
+Version: 2.0-1
+Architecture: iphoneos-arm
+Maintainer: Alleon <andjerk@gmail.com>
+Pre-Depends: firmware (>= 4.0)
+Depends: mobilesubstrate, sandcastle, gremlin
+Filename: debs/159481.deb
+Size: 36802
+MD5sum: 9a9b2354b574d595cc5ddc7796885fa1
+SHA1: 9b88d416edeb3e8a10535cd9e1afb035596a47c6
+SHA256: 4bc68c07c2f0f0e21172f8481c6c09fba9398fa124cbd9c725b97f01e7efa134
+Section: App
+Homepage: http://alleon.name/packet/yourtube2/
+Description: YourTube2 - твик, благодаря которому можно загружать контент с видео-хостинга прямо на ваш iPhone для последующего просмотра.
+Depiction: http://www.newapps.ru/depiction/yourtube2.html
+Name: YourTube 2
+Sponsor: NewApps.ru <http://www.newapps.ru>
+
+Package: name.alleon.youtubefix
+Version: 1.0
+Architecture: iphoneos-arm
+Maintainer: Alleon <andjerk@gmail.com>
+Installed-Size: 100
+Pre-Depends: firmware (>= 3.0)
+Depends: coreutils-bin, shell-cmds
+Conflicts: com.pushfix.youtubekey1, com.pushfix.youtubekey2, com.pushfix.youtubekey4,com.pushfix.youtubekey5,com.beyoip.pushfix, com.iphoneil.pushfix, com.macosmovil.pushfix, com.fishbone.pushfix, com.sinfuliphone.pushfix, com.iphonemodding.pushfix
+Filename: debs/159490.deb
+Size: 7624
+MD5sum: 26fce69b74d8125a460dc1ea0ffc4a56
+SHA1: a32f38fd5fd850346b24a605b0ae0d1df1bad3e9
+SHA256: f90514b6aef4b14e3afbba18b647fb66fed37d96acb75cca17a2fe5d254a3fec
+Section: Mod
+Description: Фикс, исправляющий приложение YouTube, которое не запускается на iPhone 2G и 3G после джейлбрейка blackra1n.
+Author: PushFix <free@pushfix.info>
+Depiction: http://www.newapps.ru/depiction/youtubefix.html
+Name: YouTube Fix #3
+Sponsor: NewApps.ru <http://www.newapps.ru>
+
+Package: name.alleon.youtubeios6
+Version: 1.0.1
+Architecture: iphoneos-arm
+Maintainer: Alleon <andjerk@gmail.com>
+Depends: firmware (>= 6.0)
+Filename: debs/159504.deb
+Size: 323676
+MD5sum: bb55a143eb9b9796a29d1d3407f5fb09
+SHA1: a61976e9e0c513cce53671031d89bb9a4d57634e
+SHA256: 831329fd689a73ef06ed3374c89034d42057878ebb5bb5ad210eca4704882622
+Section: App
+Description: Приложение YouTube для iOS 6.
+Author: Alleon <andjerk@gmail.com>
+Depiction: http://www.newapps.ru/depiction/youtubeios6.html
+Icon: file:///Library/PreferenceLoader/Preferences/3DBoard/Icon@2x.png
+Name: YouTube for iOS 6
+Sponsor: NewApps.ru <http://www.newapps.ru>
+
+Package: name.alleon.zephyr
+Version: 1.6.1-1
+Architecture: iphoneos-arm
+Maintainer: Alleon <andjerk@gmail.com>
+Installed-Size: 132
+Pre-Depends: firmware (>= 5.0)
+Depends: mobilesubstrate, preferenceloader, applist, com.rpetrich.layersnapshotter
+Conflicts: com.dapetcu21.MultiCleaner (<= 2.9.4), com.xsellize.multicleaner, com.xsellize.zephyr
+Filename: debs/159512.deb
+Size: 48422
+MD5sum: 5d5af7b8c3f791a9ba3a9455a59f8043
+SHA1: 355ed9dffef5379ac7036898ebf6b1c100abdbc5
+SHA256: 7b4446763aa985ae4f9281cf5985abcbc8c1662191c1e970955a2d2c1ee78875
+Section: App
+Homepage: http://chpwn.com/cydia/zephyr.html
+Description: Zephyr - новые жесты многозадачности для iPhone.
+Author: chpwn <support@chpwn.com>
+Depiction: http://www.newapps.ru/depiction/zephyr.html
+Icon: file:///Library/PreferenceLoader/Preferences/Zephyr@2x.png
+Name: Zephyr
+Sponsor: NewApps.ru <http://www.newapps.ru>
+
+Package: net.iwoowiz.jbme2pwn
+Version: 1.0
+Architecture: iphoneos-arm
+Maintainer: Criminal90 <andjerk@gmail.com>
+Depends: name.alleon.logorepo
+Filename: debs/159525.deb
+Size: 616072
+MD5sum: 79b928e9689fb064e3c8f3f1a52d5fa5
+SHA1: b4d761100de71ba3885154458d2ecc2f920cf9b7
+SHA256: 909aa2df3ce9da088c2ec74f504319cda4802210c2f51dab2071950aefaaaed4
+Section: Mod
+Priority: standard
+Homepage: http://alleon.name/packet/jbme2pwn/
+Description: Патч для iPhone 3Gs со старым iBoot после джейлбрейка JailbreakMe.
+Author: Criminal90 <repo@woowiz.net>
+Depiction: http://www.newapps.ru/depiction/jbme2pwn.html
+Name: JBme2Pwn
+Sponsor: NewApps.ru <http://www.newapps.ru>
+
