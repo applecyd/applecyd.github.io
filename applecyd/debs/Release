@@ -1,5 +1,5 @@
-Origin: Applecyd
-Label: Applecyd Repository
+Origin: Applecyd Repo
+Label: Applecyd  Repo
 Suite: stable
 Version: 1.0
 Codename: ios
@@ -8,9 +8,9 @@ Components: main
 Description: Applecyd Legacy iOS Repository
 MD5Sum:
  955ac68ee6d7c2a5c9c27dc65e84dd78 751 Packages
- 1b3f709bdce7f5a67707701b2f65e490 491 Packages.gz
+ 85de1450be0fa54d2c103d47ea7de240 491 Packages.gz
  df0e6a231817dbd33d622d339440ee27 563 Packages.bz2
 SHA256:
  45dbbe10744dcc720b4397a80836635eaa776f54f1af467880aa861f699426ed 751 Packages
- 0b87b395793d5f7662c6ab0aa058cb3447502e191e1e8dbf178adde01b3a5e1f 491 Packages.gz
+ 6010f56cd19e5c194684996db3f62cd9d2e2bce0abb67a2070370c55d06ec68b 491 Packages.gz
  b7bed2772f5c039e43cf9b611e9e682619501ce279443d75891e98f4c28b8c65 563 Packages.bz2
