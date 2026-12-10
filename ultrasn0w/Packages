@@ -4,7 +4,7 @@ Architecture: iphoneos-arm
 Maintainer: YaYPIXXO <viggo@lekdorf.com>
 Depends: firmware (>= 3.0), mobilesubstrate (>= 0.9.3209-1), firmware (<< 7.0)
 Conflicts: blacksn0w, yellowsn0w, gsc.wildcat
-Filename: ./debs/ultrasn0w.deb
+Filename: debs/ultrasn0w.deb
 Size: 12474
 MD5sum: c520e7730283e140dd38a43fefe9b7ea
 SHA1: 2c9417f53fc1e6c7f6e41ba29879d6c0c643b469
