@@ -1,0 +1,17 @@
+Package: ultrasn0w
+Version: 1.2.8
+Architecture: iphoneos-arm
+Maintainer: YaYPIXXO <viggo@lekdorf.com>
+Depends: firmware (>= 3.0), mobilesubstrate (>= 0.9.3209-1), firmware (<< 7.0)
+Conflicts: blacksn0w, yellowsn0w, gsc.wildcat
+Filename: ./debs/ultrasn0w.deb
+Size: 12474
+MD5sum: c520e7730283e140dd38a43fefe9b7ea
+SHA1: 2c9417f53fc1e6c7f6e41ba29879d6c0c643b469
+SHA256: 31edd7f52ae7400e599848626af141b18459c9cbed95ee6b95c777c6fd9a88e4
+Description: iPhone Dev Team's iPhone 4, 3G and 3GS software unlock, now with added PwnApple.
+Author: Dev Team <blog@iphone-dev.org>
+Depiction: http://yaypixxo.com/depictions/?p=ultrasn0w
+Name: ultrasn0w
+Sections: Ultilities
+

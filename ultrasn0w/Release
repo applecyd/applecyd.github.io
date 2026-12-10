@@ -1,0 +1,16 @@
+Origin: Applecyd Repo
+Label: Applecyd  Repo
+Suite: stable
+Version: 1.0
+Codename: ios
+Architectures: iphoneos-arm
+Components: main
+Description: Applecyd Legacy iOS Repository
+MD5Sum:
+ 60f671d475747671327f64683d72d501 657 Packages
+ 8e7f078fc0b03ceec72db2aca46eaf26 487 Packages.gz
+ b9fcac306c0c8ce73c25d1ae49aacd2d 547 Packages.bz2
+SHA256:
+ 81940fd52ebd3177ba6806e18424cac17001821ec42c80943469477f77b22b62 657 Packages
+ 5f646ef7acb69980d57351b533c1219949b767a1b80d1f146e985bbcbed52347 487 Packages.gz
+ e734b13bcc062467ebc76ca7eba7a960fc3f67eb293aa5526a39d22a332b542c 547 Packages.bz2
